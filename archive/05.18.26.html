@@ -669,32 +669,32 @@ body.view-bars .gantt td.day.status-trade-complete{ box-shadow: inset -4px 0 0 r
       </div>
     </div>
     <h1>MCC 3-Week Schedule</h1>
-    <p class="meta">Generated Thu May 21, 2026 10:06 AM · 4 active projects · 37 tasks · Folder <code>05.18.26</code></p>
+    <p class="meta">Generated Thu May 21, 2026 10:48 AM · 4 active projects · 37 tasks · Folder <code>05.18.26</code></p>
 
     <div class="kpi-row">
       <div class="kpi-tile">
         <span class="kpi-label">Today</span>
-        <span class="kpi-value">10</span>
+        <span class="kpi-value" id="kpi-today">10</span>
         <span class="kpi-sub">tasks active</span>
       </div>
       <div class="kpi-tile">
-        <span class="kpi-label">Starts this wk</span>
-        <span class="kpi-value">8</span>
+        <span class="kpi-label">Starts</span>
+        <span class="kpi-value" id="kpi-starts">8</span>
         <span class="kpi-sub">next 7 days</span>
       </div>
       <div class="kpi-tile">
         <span class="kpi-label">Completions</span>
-        <span class="kpi-value">2</span>
+        <span class="kpi-value" id="kpi-completions">2</span>
         <span class="kpi-sub">next 7 days</span>
       </div>
       <div class="kpi-tile">
         <span class="kpi-label">Trades engaged</span>
-        <span class="kpi-value">14</span>
+        <span class="kpi-value" id="kpi-trades">14</span>
         <span class="kpi-sub">on site this week</span>
       </div>
-      <div class="kpi-tile ">
+      <div class="kpi-tile " id="kpi-conflicts-tile">
         <span class="kpi-label">Conflicts</span>
-        <span class="kpi-value">0</span>
+        <span class="kpi-value" id="kpi-conflicts">0</span>
         <span class="kpi-sub">double-booked trades</span>
       </div>
     </div>
@@ -714,7 +714,7 @@ body.view-bars .gantt td.day.status-trade-complete{ box-shadow: inset -4px 0 0 r
 <section id="overview">
   <div class="tabs">
     <button class="tab-btn active" data-tab="today">Today (<span id="today-tab-date">May 21, 2026</span>)</button>
-    <button class="tab-btn" data-tab="this-week">This week (May 18 – May 24)</button>
+    <button class="tab-btn" data-tab="this-week">This week (<span id="this-week-range">May 18 – May 24</span>)</button>
   </div>
   <div id="today" class="tab-panel active">
     <div class="today-grid"><div class="today-card"><h3><a href="#project-marcella-2">Marcella 2</a></h3><ul class="today-list"><li><span class="chip status-plan">x</span> Framing- Main floor <span class="muted">— Crest Framing</span></li><li><span class="chip status-plan">x</span> Framing- Main floor walls <span class="muted">— Crest Framing</span></li><li><span class="chip status-start-complete">S/C</span> Framing- On-site crane <span class="muted">— Mountain Crane</span></li></ul></div><div class="today-card"><h3><a href="#project-o-mary">O Mary</a></h3><ul class="today-list"><li><span class="chip status-plan">X</span> Excavation - Geo Foam <span class="muted">— BTM</span></li><li><span class="chip status-plan">X</span> Excavation - Backfill <span class="muted">— BTM</span></li></ul></div><div class="today-card"><h3><a href="#project-wheeler">Wheeler</a></h3><ul class="today-list"><li><span class="chip status-plan">X</span> Concrete - Polish Level 02 and 03 <span class="muted">— RAD Concrete</span></li><li><span class="chip status-plan">X</span> Exterior - Fascia and Wall Panel Install <span class="muted">— AMI</span></li><li><span class="chip status-plan">X</span> Exterior Soffit <span class="muted">— Eagle Rock</span></li><li><span class="chip status-plan">X</span> Excavation - Storm Drains <span class="muted">— MCC Exc</span></li></ul></div><div class="today-card"><h3><a href="#project-wpr-d35">WPR D35</a></h3><ul class="today-list"><li><span class="chip status-plan">X</span> Framing - Timber Roofs <span class="muted">— Crest</span></li></ul></div></div>
@@ -856,15 +856,16 @@ document.querySelectorAll('.tab-btn').forEach(function(btn){
 });
 
 // 2. Anchor smooth-scroll with sticky-header offset
-document.querySelectorAll('a[href^="#"]').forEach(function(a){
-  a.addEventListener('click', function(e){
-    var id = a.getAttribute('href').slice(1);
-    var tgt = document.getElementById(id);
-    if (!tgt) return;
-    e.preventDefault();
-    var top = tgt.getBoundingClientRect().top + window.scrollY - 12;
-    window.scrollTo({ top: top, behavior: 'smooth' });
-  });
+// Delegated so anchors inside recomputed sections (week/upcoming/trades) keep working.
+document.addEventListener('click', function(e){
+  var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+  if (!a) return;
+  var id = a.getAttribute('href').slice(1);
+  var tgt = document.getElementById(id);
+  if (!tgt) return;
+  e.preventDefault();
+  var top = tgt.getBoundingClientRect().top + window.scrollY - 12;
+  window.scrollTo({ top: top, behavior: 'smooth' });
 });
 
 // 3. Theme toggle (light <-> dark) with prefers-color-scheme fallback
@@ -1033,6 +1034,206 @@ function rebuildTodayPanel(){
   });
   panel.appendChild(grid);
 }
+// ---- Date helpers + shared data access for the live (recomputed) sections ----
+var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+var WD_SHORT = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+var WD_LETTER = ['S','M','T','W','T','F','S'];
+var _dashData = null;
+function getDashData(){
+  if (_dashData) return _dashData;
+  var el = document.getElementById('dashboard-data');
+  if (!el) return null;
+  try { _dashData = JSON.parse(el.textContent); } catch(e){ _dashData = null; }
+  return _dashData;
+}
+function pad2(n){ return (n<10?'0':'') + n; }
+function parseIso(iso){ var a = iso.split('-'); return new Date(+a[0], +a[1]-1, +a[2]); }
+function isoOf(d){ return d.getFullYear()+'-'+pad2(d.getMonth()+1)+'-'+pad2(d.getDate()); }
+function addDaysIso(iso, n){ var d = parseIso(iso); d.setDate(d.getDate()+n); return isoOf(d); }
+function mondayOfIso(iso){ var d = parseIso(iso); var wd = d.getDay(); var off = (wd===0) ? -6 : (1-wd); d.setDate(d.getDate()+off); return isoOf(d); }
+function fmtShortIso(iso){ var d = parseIso(iso); return MONTHS[d.getMonth()] + ' ' + d.getDate(); }
+function weekdayShortIso(iso){ return WD_SHORT[parseIso(iso).getDay()]; }
+function isWeekendIso(iso){ var wd = parseIso(iso).getDay(); return wd===0 || wd===6; }
+function kindClass(kind){ return 'status-' + String(kind||'blank').replace(/_/g, '-'); }
+function slugNameMap(data){ var m = {}; data.projects.forEach(function(p){ m[p.slug] = p.name; }); return m; }
+function isStartKind(k){ return k==='start' || k==='start_complete' || k==='trade_start'; }
+function isCompleteKind(k){ return k==='complete' || k==='start_complete' || k==='trade_complete'; }
+function esc(s){ var d = document.createElement('div'); d.textContent = (s==null?'':s); return d.innerHTML; }
+
+// ---- This week grid ----
+function rebuildWeekPanel(todayIso){
+  var data = getDashData(); if (!data) return;
+  var panel = document.getElementById('this-week'); if (!panel) return;
+  var monday = mondayOfIso(todayIso);
+  var names = slugNameMap(data);
+  var weekDays = [];
+  for (var i=0;i<7;i++){ var iso = addDaysIso(monday, i); weekDays.push({iso: iso, letter: WD_LETTER[parseIso(iso).getDay()], label: fmtShortIso(iso), weekend: isWeekendIso(iso), today: iso===todayIso}); }
+  // Pivot tasks active any day this week.
+  var rowMap = {};
+  weekDays.forEach(function(wd, idx){
+    var day = data.by_date[wd.iso]; if (!day) return;
+    Object.keys(day).forEach(function(slug){
+      (day[slug].tasks||[]).forEach(function(t){
+        var key = slug + '||' + t.desc + '||' + (t.trade||'');
+        if (!rowMap[key]) rowMap[key] = {project: names[slug]||slug, slug: slug, task: t.desc, trade: t.trade||'', cells: [null,null,null,null,null,null,null]};
+        rowMap[key].cells[idx] = {code: t.status, kind: t.kind};
+      });
+    });
+  });
+  var rows = Object.keys(rowMap).map(function(k){ return rowMap[k]; });
+  rows.sort(function(a,b){ return (a.project.toLowerCase()+a.task.toLowerCase()).localeCompare(b.project.toLowerCase()+b.task.toLowerCase()); });
+  var head = '<th>Project</th><th>Task</th><th>Trade</th>';
+  weekDays.forEach(function(wd){
+    var cls = 'day' + (wd.weekend?' weekend':'') + (wd.today?' today':'');
+    head += '<th class="'+cls+'">'+esc(wd.letter)+'<br><span class="day-num">'+esc(wd.label)+'</span></th>';
+  });
+  var body = '';
+  if (!rows.length){ body = '<tr><td colspan="10" class="empty">No tasks scheduled this week across the parsed projects.</td></tr>'; }
+  rows.forEach(function(r){
+    var tr = '<td><a href="#project-'+esc(r.slug)+'">'+esc(r.project)+'</a></td><td>'+esc(r.task)+'</td><td class="muted">'+esc(r.trade)+'</td>';
+    r.cells.forEach(function(c, idx){
+      var wd = weekDays[idx];
+      var kind = c ? c.kind : 'blank';
+      var cls = 'day ' + kindClass(kind) + (wd.weekend?' weekend':'') + (wd.today?' today':'');
+      tr += '<td class="'+cls+'">'+ (c ? esc(c.code) : '') +'</td>';
+    });
+    body += '<tr>'+tr+'</tr>';
+  });
+  panel.innerHTML = '<div class="table-scroll"><table class="weekgrid"><thead><tr>'+head+'</tr></thead><tbody>'+body+'</tbody></table></div>';
+  var rng = document.getElementById('this-week-range');
+  if (rng) rng.textContent = fmtShortIso(monday) + ' – ' + fmtShortIso(addDaysIso(monday,6));
+}
+
+// ---- Upcoming (next 7 days) ----
+function collectMilestones(data, todayIso){
+  var names = slugNameMap(data);
+  var starts = [], comps = [];
+  for (var i=0;i<7;i++){
+    var iso = addDaysIso(todayIso, i);
+    var day = data.by_date[iso]; if (!day) continue;
+    Object.keys(day).forEach(function(slug){
+      (day[slug].tasks||[]).forEach(function(t){
+        var entry = {date: iso, weekday: weekdayShortIso(iso), label: fmtShortIso(iso), project: names[slug]||slug, slug: slug, task: t.desc, trade: t.trade||'', status: t.status, kind: t.kind};
+        if (isStartKind(t.kind)) starts.push(entry);
+        if (isCompleteKind(t.kind)) comps.push(entry);
+      });
+    });
+  }
+  var bySort = function(a,b){ return (a.date+a.project.toLowerCase()).localeCompare(b.date+b.project.toLowerCase()); };
+  starts.sort(bySort); comps.sort(bySort);
+  return {starts: starts, comps: comps};
+}
+function rebuildUpcoming(todayIso){
+  var data = getDashData(); if (!data) return;
+  var sec = document.getElementById('upcoming'); if (!sec) return;
+  var m = collectMilestones(data, todayIso);
+  function tbl(title, rows, emptyMsg){
+    if (!rows.length) return '<div class="upcoming-col"><h3>'+esc(title)+'</h3><p class="empty">'+esc(emptyMsg)+'</p></div>';
+    var body = rows.map(function(r){
+      return '<tr><td class="nowrap">'+esc(r.weekday+' '+r.label)+'</td><td><a href="#project-'+esc(r.slug)+'">'+esc(r.project)+'</a></td><td>'+esc(r.task)+'</td><td class="muted">'+esc(r.trade)+'</td><td><span class="chip '+kindClass(r.kind)+'">'+esc(r.status)+'</span></td></tr>';
+    }).join('');
+    return '<div class="upcoming-col"><h3>'+esc(title)+' ('+rows.length+')</h3><table class="upcoming-table"><thead><tr><th>Date</th><th>Project</th><th>Task</th><th>Trade</th><th>Code</th></tr></thead><tbody>'+body+'</tbody></table></div>';
+  }
+  // Keep the section's <h2> + meta, replace only the grid.
+  var grid = sec.querySelector('.upcoming-grid');
+  var html = '<div class="upcoming-grid">' + tbl('Starts (next 7 days)', m.starts, 'No starts in the next 7 days.') + tbl('Completions (next 7 days)', m.comps, 'No completions in the next 7 days.') + '</div>';
+  if (grid) grid.outerHTML = html;
+}
+
+// ---- Trade utilization ----
+function buildTradeIndex(data){
+  var names = slugNameMap(data);
+  var trades = {};
+  Object.keys(data.by_date).forEach(function(iso){
+    var day = data.by_date[iso];
+    Object.keys(day).forEach(function(slug){
+      (day[slug].tasks||[]).forEach(function(t){
+        var raw = (t.trade||'').trim(); if (!raw) return;
+        var key = raw.toLowerCase().replace(/\s+/g,' ');
+        if (!trades[key]) trades[key] = {display: raw, projects: {}};
+        if (!trades[key].projects[slug]) trades[key].projects[slug] = {name: names[slug]||slug, slug: slug, dates: {}};
+        trades[key].projects[slug].dates[iso] = true;
+      });
+    });
+  });
+  return trades;
+}
+function rebuildTrades(todayIso){
+  var data = getDashData(); if (!data) return;
+  var sec = document.getElementById('trades'); if (!sec) return;
+  var monday = mondayOfIso(todayIso);
+  var weekSet = {}; for (var i=0;i<7;i++) weekSet[addDaysIso(monday,i)] = true;
+  var trades = buildTradeIndex(data);
+  var keys = Object.keys(trades).sort();
+  var active = [], idle = [];
+  keys.forEach(function(key){
+    var info = trades[key];
+    var allDates = {};
+    Object.keys(info.projects).forEach(function(slug){ Object.keys(info.projects[slug].dates).forEach(function(d){ allDates[d]=true; }); });
+    var inWeekDates = Object.keys(allDates).filter(function(d){ return weekSet[d]; });
+    // conflicts: dates where this trade is at >=2 projects
+    var dateProj = {};
+    Object.keys(info.projects).forEach(function(slug){ Object.keys(info.projects[slug].dates).forEach(function(d){ (dateProj[d] = dateProj[d] || {})[slug] = true; }); });
+    var conflictLabels = Object.keys(dateProj).filter(function(d){ return Object.keys(dateProj[d]).length >= 2; }).sort().map(fmtShortIso);
+    var projRows = Object.keys(info.projects).map(function(slug){
+      var ds = Object.keys(info.projects[slug].dates).sort();
+      var inWk = ds.filter(function(d){ return weekSet[d]; }).length;
+      return {name: info.projects[slug].name, slug: slug, day_count: ds.length, in_week: inWk, first: ds.length?fmtShortIso(ds[0]):'', last: ds.length?fmtShortIso(ds[ds.length-1]):''};
+    }).sort(function(a,b){ return a.name.toLowerCase().localeCompare(b.name.toLowerCase()); });
+    var rec = {display: info.display, total: Object.keys(allDates).length, inWeek: inWeekDates.length, projects: projRows, conflicts: conflictLabels, activeThisWeek: inWeekDates.length>0};
+    (rec.activeThisWeek ? active : idle).push(rec);
+  });
+  function card(c){
+    var conflict = c.conflicts.length ? ' <span class="badge badge-warn" title="Same contractor at multiple projects on the same day">⚠ overlapping '+esc(c.conflicts.join(', '))+'</span>' : '';
+    var rows = c.projects.map(function(p){ return '<tr><td><a href="#project-'+esc(p.slug)+'">'+esc(p.name)+'</a></td><td class="num">'+p.day_count+'</td><td class="num">'+p.in_week+'</td><td class="muted">'+esc(p.first+' – '+p.last)+'</td></tr>'; }).join('');
+    return '<div class="contractor'+(c.conflicts.length?' has-conflict':'')+'"><h4>'+esc(c.display)+conflict+' <span class="muted small">('+c.total+' day'+(c.total===1?'':'s')+' in the 3–5 week look-ahead, '+c.inWeek+' of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+  }
+  var activeHtml = active.length ? active.map(card).join('') : '<p class="empty">No contractors active this week.</p>';
+  var idleHtml = idle.length ? '<details class="idle"><summary>Idle this week ('+idle.length+' contractor'+(idle.length===1?'':'s')+')</summary>'+idle.map(card).join('')+'</details>' : '';
+  // Replace everything after the section's <h2> and meta <p>.
+  var keep = '';
+  var h2 = sec.querySelector('h2'); var meta = sec.querySelector('.meta');
+  if (h2) keep += h2.outerHTML;
+  if (meta) keep += meta.outerHTML;
+  sec.innerHTML = keep + activeHtml + idleHtml;
+}
+
+// ---- KPI tiles ----
+function recomputeKpis(todayIso){
+  var data = getDashData(); if (!data) return;
+  var monday = mondayOfIso(todayIso);
+  var weekSet = {}; for (var i=0;i<7;i++) weekSet[addDaysIso(monday,i)] = true;
+  // Today active count
+  var todayCount = 0;
+  var td = data.by_date[todayIso];
+  if (td) Object.keys(td).forEach(function(slug){ if (td[slug].tasks) todayCount += td[slug].tasks.length; });
+  // Starts / completions next 7 days
+  var m = collectMilestones(data, todayIso);
+  // Trades engaged this week (distinct normalized trade with activity Mon-Sun)
+  var engaged = {};
+  Object.keys(weekSet).forEach(function(iso){
+    var day = data.by_date[iso]; if (!day) return;
+    Object.keys(day).forEach(function(slug){ (day[slug].tasks||[]).forEach(function(t){ var raw=(t.trade||'').trim(); if (raw) engaged[raw.toLowerCase().replace(/\s+/g,' ')] = true; }); });
+  });
+  // Conflicts across whole schedule: (trade,date) at >=2 projects
+  var trades = buildTradeIndex(data);
+  var conflictCount = 0;
+  Object.keys(trades).forEach(function(key){
+    var dateProj = {};
+    var prj = trades[key].projects;
+    Object.keys(prj).forEach(function(slug){ Object.keys(prj[slug].dates).forEach(function(d){ (dateProj[d]=dateProj[d]||{})[slug]=true; }); });
+    Object.keys(dateProj).forEach(function(d){ if (Object.keys(dateProj[d]).length>=2) conflictCount++; });
+  });
+  var set = function(id, v){ var el = document.getElementById(id); if (el) el.textContent = v; };
+  set('kpi-today', todayCount);
+  set('kpi-starts', m.starts.length);
+  set('kpi-completions', m.comps.length);
+  set('kpi-trades', Object.keys(engaged).length);
+  set('kpi-conflicts', conflictCount);
+  var ct = document.getElementById('kpi-conflicts-tile');
+  if (ct) ct.classList.toggle('kpi-tile--alert', conflictCount > 0);
+}
+
 function refreshGanttTodayColumn(){
   var todayIso = getLocalTodayIso();
   document.querySelectorAll('.gantt .day.today').forEach(function(el){
@@ -1054,6 +1255,10 @@ function refreshTodayViews(force){
   lastRenderedToday = todayIso;
   updateTodayLabel();
   rebuildTodayPanel();
+  rebuildWeekPanel(todayIso);
+  rebuildUpcoming(todayIso);
+  rebuildTrades(todayIso);
+  recomputeKpis(todayIso);
   refreshGanttTodayColumn();
   positionTodayMarkers();
 }
