@@ -1,0 +1,1380 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>MCC 3-Week Schedule — Week of Jun 1, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Surfaces */
+  --bg:           #f4efe2;
+  --bg-elev:      #fbf7ec;
+  --card-bg:      #ffffff;
+  --card-bg-alt:  #faf6ec;
+  --line:         #e3dcc8;
+  --line-strong:  #c9c0a6;
+  /* Ink */
+  --ink:          #0a1f3a;
+  --ink-strong:   #061327;
+  --muted:        #5e6e85;
+  --muted-2:      #8a93a3;
+  /* Brand */
+  --accent:       #0a2540;
+  --accent-ink:   #f4efe2;
+  --accent-2:     #0891b2;
+  --accent-2-soft:#cfeaf4;
+  /* Calendar */
+  --weekend:      #ebe4cf;
+  --holiday-stripe: repeating-linear-gradient(45deg, #ead9b7, #ead9b7 5px, #d6c08c 5px, #d6c08c 10px);
+  --today-line:   #0891b2;
+  /* Status */
+  --plan:         #d4e7f4;   --plan-ink:    #0a3556;
+  --start:        #c4e0d2;   --start-ink:   #0f5240;
+  --complete:     #f4d2c6;   --complete-ink:#6e2418;
+  --trade-start:  #dbecd0;   --trade-start-ink: #2a5e1d;
+  --trade-complete:#f6dccd;  --trade-complete-ink:#7a3a1a;
+  --delayed:      #f1c172;   --delayed-ink: #5a3500;
+  --meeting:      #d6cfe8;   --meeting-ink: #36256e;
+  /* Bars palette */
+  --bar-pal-0: #0a2540;
+  --bar-pal-1: #0891b2;
+  --bar-pal-2: #c2682a;
+  --bar-pal-3: #4a5d8a;
+  --bar-pal-4: #b8336a;
+  --bar-pal-5: #2f7d6a;
+  /* Section header */
+  --section-bg:   #0a2540;
+  --section-ink:  #f4efe2;
+  /* Warning */
+  --warn-bg: #fff4e5;
+  --warn-ink: #8a4b00;
+  /* Effects */
+  --radius-sm: 6px;
+  --radius:    10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 2px rgba(10, 31, 58, 0.06);
+  --shadow:    0 4px 14px -4px rgba(10, 31, 58, 0.10), 0 2px 4px -2px rgba(10, 31, 58, 0.06);
+  --shadow-lg: 0 12px 32px -8px rgba(10, 31, 58, 0.18), 0 4px 10px -4px rgba(10, 31, 58, 0.08);
+  /* Type */
+  --font-serif: "Fraunces", ui-serif, Georgia, "Times New Roman", serif;
+  --font-sans:  "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono:  "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+:root[data-theme="dark"] {
+  --bg:           #0a1626;
+  --bg-elev:      #0f1d33;
+  --card-bg:      #122340;
+  --card-bg-alt:  #0e1c34;
+  --line:         #1f3559;
+  --line-strong:  #2c4a78;
+  --ink:          #e7eef9;
+  --ink-strong:   #ffffff;
+  --muted:        #93a4c2;
+  --muted-2:      #6c7d99;
+  --accent:       #67e8f9;
+  --accent-ink:   #062236;
+  --accent-2:     #22d3ee;
+  --accent-2-soft:#0e3d4e;
+  --weekend:      #0d1c33;
+  --holiday-stripe: repeating-linear-gradient(45deg, #1a2a48, #1a2a48 5px, #25395d 5px, #25395d 10px);
+  --today-line:   #22d3ee;
+  --plan:         #143a5a;   --plan-ink:    #b6dcf2;
+  --start:        #134438;   --start-ink:   #a7e0cd;
+  --complete:     #4a2218;   --complete-ink:#f3bfaf;
+  --trade-start:  #1a3a22;   --trade-start-ink: #b6e0a3;
+  --trade-complete:#4a2a18;  --trade-complete-ink:#f3c5ae;
+  --delayed:      #6b4410;   --delayed-ink: #ffd99a;
+  --meeting:      #2c2455;   --meeting-ink: #cdc3f2;
+  --bar-pal-0: #1d4f8a;
+  --bar-pal-1: #22d3ee;
+  --bar-pal-2: #e08a3c;
+  --bar-pal-3: #7a8ed1;
+  --bar-pal-4: #e06a8a;
+  --bar-pal-5: #4dbeac;
+  --section-bg:   #1a3057;
+  --section-ink:  #e7eef9;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow:    0 4px 14px -4px rgba(0, 0, 0, 0.5), 0 2px 4px -2px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 12px 32px -8px rgba(0, 0, 0, 0.6), 0 4px 10px -4px rgba(0, 0, 0, 0.4);
+}
+/* === Globals === */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 14px; line-height: 1.45;
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+::selection { background: var(--accent-2-soft); color: var(--ink-strong); }
+:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; border-radius: 4px; }
+code { font-family: var(--font-mono); font-feature-settings: "tnum"; }
+
+/* === Topbar / hero === */
+.topbar {
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+.topbar-inner { max-width: 1480px; margin: 0 auto; padding: 28px 32px 20px; }
+.topbar-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 11px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--accent-2);
+}
+.topbar h1 {
+  font-family: var(--font-serif); font-weight: 600;
+  font-size: 32px; line-height: 1.1; margin: 6px 0 6px;
+  color: var(--ink-strong); letter-spacing: -0.015em;
+  font-optical-sizing: auto;
+}
+.topbar .meta { color: var(--muted); font-size: 13px; margin: 0 0 20px; }
+.topbar .meta code {
+  font-family: var(--font-mono); font-size: 12px;
+  background: var(--accent-2-soft); color: var(--ink-strong);
+  padding: 2px 7px; border-radius: 4px;
+}
+
+.topbar-controls { display: flex; gap: 8px; align-items: center; }
+.icon-btn, .pill-btn {
+  font-family: var(--font-sans); cursor: pointer;
+  background: var(--card-bg); border: 1px solid var(--line);
+  color: var(--ink);
+}
+.icon-btn { width: 32px; height: 32px; border-radius: 8px; display: grid; place-items: center; padding: 0; }
+.icon-btn svg { width: 16px; height: 16px; stroke: currentColor; }
+.icon-btn:hover { background: var(--accent-2-soft); border-color: var(--accent-2); color: var(--accent-2); }
+.icon-btn .icon-sun, .icon-btn .icon-moon { display: none; }
+.icon-btn[data-theme="light"] .icon-moon { display: block; }
+.icon-btn[data-theme="dark"]  .icon-sun  { display: block; }
+
+.pill-btn {
+  height: 32px; padding: 0 12px; border-radius: 999px;
+  display: inline-flex; align-items: center; gap: 8px; font-size: 12px;
+}
+.pill-btn-label { color: var(--muted); }
+.pill-btn-value { font-weight: 600; color: var(--ink-strong); }
+.pill-btn:hover { border-color: var(--accent-2); }
+body.view-bars .pill-btn { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+body.view-bars .pill-btn .pill-btn-label,
+body.view-bars .pill-btn .pill-btn-value { color: var(--accent-ink); }
+
+/* KPI tiles */
+.kpi-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.kpi-tile {
+  background: var(--card-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  display: flex; flex-direction: column; gap: 4px;
+  box-shadow: var(--shadow-sm);
+  position: relative; overflow: hidden;
+}
+.kpi-tile::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  opacity: 0.85;
+}
+.kpi-tile--alert::after { background: linear-gradient(90deg, var(--delayed-ink), var(--delayed)); }
+.kpi-label {
+  font-family: var(--font-sans); font-size: 11px; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+}
+.kpi-value {
+  font-family: var(--font-mono); font-size: 36px; font-weight: 600;
+  color: var(--ink-strong); line-height: 1;
+  font-feature-settings: "tnum";
+}
+.kpi-tile--alert .kpi-value { color: var(--delayed-ink); }
+.kpi-sub { font-size: 12px; color: var(--muted); }
+
+/* Anchor nav (pills) */
+.anchors {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px;
+  font-size: 13px;
+}
+.anchors a {
+  color: var(--ink); text-decoration: none;
+  padding: 6px 10px; border-radius: 999px;
+  border: 1px solid transparent;
+  transition: background 120ms, border-color 120ms;
+}
+.anchors a:hover { background: var(--card-bg); border-color: var(--line); color: var(--accent-2); }
+.anchors-sep { width: 1px; height: 14px; background: var(--line-strong); margin: 0 6px; }
+
+/* === Sections === */
+section { padding: 28px 32px; max-width: 1480px; margin: 0 auto; }
+section > h2, .section-toggle h2 {
+  font-family: var(--font-serif); font-weight: 600;
+  font-size: 22px; margin: 0 0 4px;
+  color: var(--ink-strong); letter-spacing: -0.01em;
+}
+section .meta { color: var(--muted); font-size: 12px; margin: 0 0 16px; }
+
+/* === Collapsible sections === */
+.section-toggle {
+  display: flex; align-items: center; gap: 10px;
+  width: 100%; background: none; border: none; cursor: pointer;
+  padding: 6px 0; margin: 0 0 8px; text-align: left; font: inherit; color: inherit;
+  border-bottom: 1px solid transparent;
+}
+.section-toggle:hover h2 { color: var(--accent-2); }
+.section-toggle h2 { margin: 0; }
+.section-toggle .caret {
+  flex: none; width: 0; height: 0;
+  border-left: 7px solid var(--muted);
+  border-top: 5px solid transparent; border-bottom: 5px solid transparent;
+  transition: transform 140ms ease;
+}
+.collapsible:not(.collapsed) > .section-toggle .caret { transform: rotate(90deg); }
+.section-toggle:hover .caret { border-left-color: var(--accent-2); }
+.collapsible.collapsed > .section-body { display: none; }
+.collapsible.collapsed > .section-toggle { margin-bottom: 0; opacity: 0.85; }
+.empty { color: var(--muted); font-style: italic; padding: 8px 0; }
+.muted { color: var(--muted); }
+.muted.small, .small { font-size: 11px; }
+.nowrap { white-space: nowrap; }
+.num { text-align: right; }
+
+/* === Tabs === */
+.tabs {
+  display: flex; gap: 2px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 20px;
+}
+.tab-btn {
+  background: none; border: none; cursor: pointer;
+  font-family: var(--font-sans); font-size: 13px; font-weight: 500;
+  color: var(--muted);
+  padding: 12px 18px;
+  border-bottom: 2px solid transparent;
+  transition: color 120ms, border-color 120ms;
+  margin-bottom: -1px;
+}
+.tab-btn:hover { color: var(--ink); }
+.tab-btn.active {
+  color: var(--ink-strong);
+  border-bottom-color: var(--accent-2);
+  font-weight: 600;
+}
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+
+/* === Today grid === */
+.today-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.today-card {
+  background: var(--card-bg); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow-sm);
+  padding: 18px 20px;
+  transition: box-shadow 160ms;
+}
+.today-card:hover { box-shadow: var(--shadow); }
+.today-card h3 {
+  font-family: var(--font-serif); font-size: 16px; font-weight: 600;
+  margin: 0 0 12px; color: var(--ink-strong);
+}
+.today-card h3 a { color: inherit; text-decoration: none; }
+.today-card h3 a:hover { color: var(--accent-2); }
+.today-list { list-style: none; padding: 0; margin: 0; }
+.today-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; gap: 10px;
+}
+.today-list li:last-child { border-bottom: none; }
+.holiday-banner {
+  background: var(--holiday-stripe); padding: 10px 12px;
+  border-radius: var(--radius-sm); margin: 0; font-size: 13px;
+  color: var(--ink-strong);
+}
+
+/* === Chips === */
+.chip {
+  display: inline-flex; align-items: center; justify-content: center;
+  height: 20px; min-width: 26px; padding: 0 8px;
+  border-radius: 999px;
+  font-family: var(--font-sans); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.02em; line-height: 1;
+}
+.chip.status-plan          { background: var(--plan);          color: var(--plan-ink); }
+.chip.status-start         { background: var(--start);         color: var(--start-ink); }
+.chip.status-complete      { background: var(--complete);      color: var(--complete-ink); }
+.chip.status-start-complete{
+  background: linear-gradient(90deg, var(--start) 0 50%, var(--complete) 50% 100%);
+  color: var(--ink-strong);
+}
+.chip.status-trade-start   {
+  background: var(--trade-start); color: var(--trade-start-ink);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--trade-start-ink) 50%, transparent);
+}
+.chip.status-trade-complete{
+  background: var(--trade-complete); color: var(--trade-complete-ink);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--trade-complete-ink) 50%, transparent);
+}
+.chip.status-delayed       { background: var(--delayed);       color: var(--delayed-ink); }
+.chip.status-meeting       { background: var(--meeting);       color: var(--meeting-ink); }
+
+/* === Tables (shared) === */
+table { border-collapse: separate; border-spacing: 0; width: 100%; }
+.table-scroll { overflow-x: auto; background: var(--card-bg); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--line); font-size: 13px; }
+th {
+  background: transparent; color: var(--muted);
+  font-family: var(--font-sans); font-weight: 600;
+  font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;
+}
+tbody tr:hover td { background: var(--accent-2-soft); }
+
+/* === Week grid === */
+.weekgrid { font-size: 13px; }
+.weekgrid th.day, .weekgrid td.day { text-align: center; padding: 6px 6px; min-width: 38px; border-bottom: 1px solid var(--line); }
+.weekgrid th.day { font-size: 11px; }
+.weekgrid .day-num { font-family: var(--font-mono); font-weight: normal; color: var(--muted); font-size: 10px; }
+.weekgrid td.day { font-weight: 700; font-size: 11px; }
+.weekgrid td.day.today { background-color: var(--accent-2-soft); }
+.day.weekend { background: var(--weekend); }
+.day.holiday { background: var(--holiday-stripe); }
+td.day.status-plan { background: var(--plan); color: var(--plan-ink); }
+td.day.status-start { background: var(--start); color: var(--start-ink); }
+td.day.status-complete { background: var(--complete); color: var(--complete-ink); }
+td.day.status-start-complete { background: linear-gradient(90deg, var(--start) 0 50%, var(--complete) 50% 100%); color: var(--ink-strong); }
+td.day.status-trade-start { background: var(--trade-start); color: var(--trade-start-ink); }
+td.day.status-trade-complete { background: var(--trade-complete); color: var(--trade-complete-ink); }
+td.day.status-delayed { background: var(--delayed); color: var(--delayed-ink); }
+td.day.status-meeting { background: var(--meeting); color: var(--meeting-ink); }
+td.day.status-annotation { color: var(--muted); font-style: italic; font-weight: normal; }
+td.day.status-blank { color: transparent; }
+
+/* === Trade utilization === */
+.contractor {
+  background: var(--card-bg); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow-sm);
+  padding: 16px 18px; margin-bottom: 12px;
+  transition: box-shadow 160ms;
+}
+.contractor:hover { box-shadow: var(--shadow); }
+.contractor.has-conflict {
+  border-left: 3px solid var(--delayed-ink);
+  background: linear-gradient(90deg, color-mix(in srgb, var(--delayed) 30%, var(--card-bg)) 0, var(--card-bg) 60%);
+}
+.contractor h4 {
+  font-family: var(--font-sans); font-size: 14px; font-weight: 600;
+  margin: 0 0 12px; color: var(--ink-strong);
+  display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;
+}
+.contractor h4 .muted.small { font-family: var(--font-mono); font-feature-settings: "tnum"; }
+.badge { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; }
+.badge-warn { background: color-mix(in srgb, var(--delayed) 60%, transparent); color: var(--delayed-ink); }
+.contractor-table { font-size: 12px; table-layout: fixed; width: 100%; }
+.contractor-table th, .contractor-table td { padding: 8px 10px; border-bottom: 1px solid var(--line); }
+.contractor-table th { background: transparent; border-bottom: 1px solid var(--line-strong); }
+.contractor-table th:nth-child(1), .contractor-table td:nth-child(1) { width: 26%; }
+.contractor-table th:nth-child(2), .contractor-table td:nth-child(2) { width: 22%; text-align: center; }
+.contractor-table th:nth-child(3), .contractor-table td:nth-child(3) { width: 26%; text-align: center; }
+.contractor-table th:nth-child(4), .contractor-table td:nth-child(4) { width: 26%; }
+.contractor-table td { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.idle { margin-top: 16px; }
+.idle summary {
+  cursor: pointer; padding: 10px 14px; color: var(--muted); font-size: 13px;
+  border: 1px dashed var(--line); border-radius: var(--radius);
+  background: var(--card-bg); list-style: none;
+}
+.idle summary::before { content: "▸ "; color: var(--accent-2); font-weight: 700; }
+.idle[open] summary::before { content: "▾ "; }
+.idle summary::-webkit-details-marker { display: none; }
+.idle summary:hover { color: var(--ink); border-color: var(--accent-2); }
+.idle .contractor { margin-top: 10px; }
+
+/* === Upcoming === */
+.upcoming-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.upcoming-col {
+  background: var(--card-bg); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow-sm);
+  padding: 18px 20px;
+}
+.upcoming-col h3 {
+  font-family: var(--font-serif); font-size: 16px; font-weight: 600;
+  margin: 0 0 12px; color: var(--ink-strong);
+}
+.upcoming-table { font-size: 12px; }
+.upcoming-table th, .upcoming-table td { padding: 8px 10px; }
+.upcoming-table td.nowrap {
+  font-family: var(--font-mono); font-feature-settings: "tnum";
+  color: var(--ink-strong); font-size: 12px;
+}
+
+/* === Gantt === */
+.project-card {
+  background: var(--card-bg); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow-sm);
+  margin-bottom: 24px; overflow: hidden;
+}
+.project-header {
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--line);
+  display: flex; flex-direction: column; gap: 4px;
+}
+.project-header h2 {
+  font-family: var(--font-serif); font-size: 22px; font-weight: 600;
+  margin: 0; color: var(--ink-strong); letter-spacing: -0.01em;
+}
+.project-header .meta { font-size: 12px; color: var(--muted); margin: 0; }
+
+.gantt-scroll { overflow-x: auto; position: relative; }
+.gantt { font-family: var(--font-sans); font-size: 12px; }
+.gantt th, .gantt td { border-bottom: 1px solid var(--line); padding: 4px 6px; }
+.gantt th.day, .gantt td.day {
+  text-align: center; min-width: 30px; max-width: 30px;
+  padding: 4px 0; font-weight: 600; font-size: 11px;
+  border-right: 1px solid color-mix(in srgb, var(--line) 60%, transparent);
+}
+.gantt thead th.task-col,
+.gantt thead th.contractor-col {
+  background: var(--card-bg-alt);
+  font-family: var(--font-sans); font-size: 11px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--muted);
+  text-align: left; padding: 10px 14px;
+  border-bottom: 1px solid var(--line-strong);
+}
+.gantt thead .day-letters th.day {
+  background: var(--card-bg-alt);
+  color: var(--muted);
+  font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em;
+}
+.gantt thead .day-numbers th.day {
+  background: var(--card-bg-alt);
+  color: var(--ink); font-family: var(--font-mono); font-feature-settings: "tnum";
+  border-bottom: 1px solid var(--line-strong);
+}
+.gantt thead .day-numbers th.day .month {
+  display: block; font-family: var(--font-sans);
+  font-size: 9px; color: var(--muted); font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.06em; margin-top: 1px;
+}
+.gantt thead .day-numbers th.day .holiday-tag {
+  display: block; font-size: 9px; color: var(--delayed-ink); font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.04em; margin-top: 1px;
+}
+.gantt tbody tr.task:nth-child(even) { background: var(--card-bg-alt); }
+.gantt tbody tr.task:hover { background: var(--accent-2-soft); }
+.gantt tbody tr.task:hover .task-col,
+.gantt tbody tr.task:hover .contractor-col { background: var(--accent-2-soft); }
+.gantt tbody tr.section-header th {
+  background: var(--section-bg); color: var(--section-ink);
+  font-family: var(--font-sans); font-weight: 600;
+  text-transform: uppercase; font-size: 11px; letter-spacing: 0.1em;
+  padding: 8px 14px;
+}
+
+.gantt .task-col {
+  position: sticky; left: 0; background: inherit; z-index: 2;
+  width: 240px; min-width: 240px; max-width: 240px;
+  font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  box-shadow: 1px 0 0 var(--line);
+  color: var(--ink);
+}
+/* Comment indicator + hover tooltip (single global tooltip positioned by JS) */
+.gantt tr.task.has-comment { cursor: help; }
+.comment-dot {
+  display: inline-block;
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--accent-2);
+  margin-left: 6px; vertical-align: middle;
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent-2) 25%, transparent);
+}
+.comment-tooltip {
+  position: fixed; left: 0; top: 0;
+  width: 320px; max-width: calc(100vw - 24px);
+  padding: 12px 14px;
+  background: var(--card-bg);
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--accent-2);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-lg);
+  font-size: 13px; font-style: italic; line-height: 1.5;
+  white-space: normal; word-break: break-word;
+  z-index: 1000; pointer-events: none;
+  opacity: 0; visibility: hidden;
+  transform: translateY(-4px);
+  transition: opacity 120ms, transform 120ms, visibility 120ms;
+}
+.comment-tooltip.visible {
+  opacity: 1; visibility: visible; transform: translateY(0);
+}
+.gantt .contractor-col {
+  position: sticky; left: 240px; background: inherit; z-index: 2;
+  width: 120px; min-width: 120px; max-width: 120px;
+  font-weight: 400; color: var(--muted);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  box-shadow: 6px 0 8px -6px rgba(10,31,58,0.15), 1px 0 0 var(--line);
+}
+.gantt tr.section-header .task-col, .gantt tr.section-header .contractor-col { box-shadow: none; }
+.gantt tr.task.indent-1 .task-col { padding-left: 24px; }
+
+/* Gantt cell statuses */
+.gantt td.day.status-plan          { background: var(--plan);     color: var(--plan-ink); }
+.gantt td.day.status-start         { background: var(--start);    color: var(--start-ink); }
+.gantt td.day.status-complete      { background: var(--complete); color: var(--complete-ink); }
+.gantt td.day.status-start-complete{
+  background: linear-gradient(90deg, var(--start) 0 50%, var(--complete) 50% 100%);
+  color: var(--ink-strong);
+}
+.gantt td.day.status-trade-start {
+  background: var(--trade-start); color: var(--trade-start-ink);
+  box-shadow: inset 3px 0 0 var(--trade-start-ink);
+}
+.gantt td.day.status-trade-complete {
+  background: var(--trade-complete); color: var(--trade-complete-ink);
+  box-shadow: inset -3px 0 0 var(--trade-complete-ink);
+}
+.gantt td.day.status-delayed { background: var(--delayed); color: var(--delayed-ink); font-weight: 700; }
+.gantt td.day.status-meeting { background: var(--meeting); color: var(--meeting-ink); font-weight: 700; }
+.gantt td.day.status-annotation { color: var(--muted); font-style: italic; font-weight: normal; font-size: 10px; }
+
+/* Gantt header weekend/holiday/today accents */
+.gantt th.day.weekend, .gantt td.day.weekend { background-color: var(--weekend); }
+.gantt th.day.holiday, .gantt td.day.holiday { background: var(--holiday-stripe); }
+.gantt th.day.today, .gantt td.day.today { background-color: var(--accent-2-soft); }
+/* status fills should still win on today's column */
+.gantt td.day.today.status-plan          { background: var(--plan); }
+.gantt td.day.today.status-start         { background: var(--start); }
+.gantt td.day.today.status-complete      { background: var(--complete); }
+.gantt td.day.today.status-start-complete{ background: linear-gradient(90deg, var(--start) 0 50%, var(--complete) 50% 100%); }
+.gantt td.day.today.status-trade-start   { background: var(--trade-start); }
+.gantt td.day.today.status-trade-complete{ background: var(--trade-complete); }
+.gantt td.day.today.status-delayed       { background: var(--delayed); }
+.gantt td.day.today.status-meeting       { background: var(--meeting); }
+
+/* Today vertical line overlay (positioned by JS) */
+.today-marker {
+  position: absolute; top: 0; bottom: 0;
+  width: 2px; background: var(--today-line);
+  pointer-events: none; z-index: 3;
+  display: none;
+}
+.today-marker::before {
+  content: ""; position: absolute; left: -3px; top: 0;
+  width: 8px; height: 8px; border-radius: 999px;
+  background: var(--today-line);
+}
+.today-marker-flag {
+  position: absolute; top: 6px; left: 8px;
+  background: var(--today-line); color: var(--accent-ink);
+  font-family: var(--font-mono); font-size: 10px; font-weight: 600;
+  padding: 2px 7px; border-radius: 4px; white-space: nowrap;
+  text-transform: uppercase; letter-spacing: 0.06em;
+}
+
+/* === Bars view === */
+body.view-bars .gantt td.day { color: transparent !important; padding: 0; border-right: none; }
+body.view-bars .gantt td.day.status-blank { background: transparent; }
+body.view-bars .gantt td.day.status-blank.weekend { background: var(--weekend); }
+body.view-bars .gantt td.day.status-blank.holiday { background: var(--holiday-stripe); }
+body.view-bars .gantt tr.pal-0 td.day:not(.status-blank):not(.status-annotation) { background: var(--bar-pal-0); }
+body.view-bars .gantt tr.pal-1 td.day:not(.status-blank):not(.status-annotation) { background: var(--bar-pal-1); }
+body.view-bars .gantt tr.pal-2 td.day:not(.status-blank):not(.status-annotation) { background: var(--bar-pal-2); }
+body.view-bars .gantt tr.pal-3 td.day:not(.status-blank):not(.status-annotation) { background: var(--bar-pal-3); }
+body.view-bars .gantt tr.pal-4 td.day:not(.status-blank):not(.status-annotation) { background: var(--bar-pal-4); }
+body.view-bars .gantt tr.pal-5 td.day:not(.status-blank):not(.status-annotation) { background: var(--bar-pal-5); }
+body.view-bars .gantt td.day.bar-start { border-top-left-radius: 6px; border-bottom-left-radius: 6px; }
+body.view-bars .gantt td.day.bar-end   { border-top-right-radius: 6px; border-bottom-right-radius: 6px; }
+body.view-bars .gantt td.day.status-start         { box-shadow: inset 4px 0 0 rgba(0,0,0,0.55); }
+body.view-bars .gantt td.day.status-complete      { box-shadow: inset -4px 0 0 rgba(0,0,0,0.55); }
+body.view-bars .gantt td.day.status-start-complete{ box-shadow: inset 4px 0 0 rgba(0,0,0,0.55), inset -4px 0 0 rgba(0,0,0,0.55); }
+body.view-bars .gantt td.day.status-trade-start   { box-shadow: inset 4px 0 0 rgba(0,0,0,0.35); }
+body.view-bars .gantt td.day.status-trade-complete{ box-shadow: inset -4px 0 0 rgba(0,0,0,0.35); }
+
+/* === Mobile stack (per-project, hidden on desktop) === */
+.gantt-stack { display: none; padding: 4px 16px 16px; }
+.stack-section {
+  background: var(--section-bg); color: var(--section-ink);
+  padding: 8px 14px; border-radius: var(--radius-sm);
+  margin: 16px 0 8px;
+  font-family: var(--font-sans); font-weight: 600;
+  text-transform: uppercase; font-size: 11px; letter-spacing: 0.1em;
+}
+.stack-task { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.stack-task .stack-title { font-weight: 600; color: var(--ink-strong); }
+.stack-task .stack-dates { color: var(--muted); font-family: var(--font-mono); font-size: 12px; margin-top: 4px; }
+.stack-comment {
+  margin-top: 6px; padding: 8px 10px;
+  background: var(--card-bg-alt); border-left: 3px solid var(--accent-2);
+  border-radius: var(--radius-sm); font-size: 12px; color: var(--ink); font-style: italic;
+}
+.stack-task.indent-1 { padding-left: 16px; }
+
+/* === Footer === */
+.bottombar {
+  background: var(--bg-elev); border-top: 1px solid var(--line);
+  padding: 24px 32px; margin-top: 48px;
+}
+.bottombar p { margin: 6px 0; font-size: 12px; color: var(--muted); max-width: 1480px; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: center; max-width: 1480px; }
+.legend-group { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); }
+
+/* === Warnings === */
+.warn-banner {
+  background: var(--warn-bg); color: var(--warn-ink);
+  padding: 10px 14px; margin: 12px 0 0;
+  border-left: 3px solid var(--delayed-ink); border-radius: var(--radius-sm);
+  font-size: 13px;
+}
+
+/* === Mobile === */
+@media (max-width: 1100px) {
+  .kpi-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 800px) {
+  .topbar-inner { padding: 18px 18px 14px; }
+  .topbar h1 { font-size: 24px; }
+  .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kpi-value { font-size: 28px; }
+  .upcoming-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+  section { padding: 16px; }
+  .gantt-scroll { display: none; }
+  .gantt-stack  { display: block; }
+  .anchors a { padding: 4px 8px; font-size: 12px; }
+  .today-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .kpi-row { grid-template-columns: 1fr; }
+}
+
+/* === Print === */
+@media print {
+  .topbar { position: static; box-shadow: none; backdrop-filter: none; }
+  .topbar-controls, .anchors, .tab-btn:not(.active), .idle summary, .today-marker { display: none !important; }
+  .tab-panel { display: block !important; }
+  .project-card { break-inside: avoid; box-shadow: none; }
+  .gantt-scroll { overflow: visible; }
+  body { background: white; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-row">
+      <span class="eyebrow">Week of Jun 1 – Jun 7, 2026</span>
+      <div class="topbar-controls">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle theme" data-theme="light">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button id="view-toggle" class="pill-btn" type="button" title="Toggle Gantt cell view vs solid-bar view">
+          <span class="pill-btn-label">View</span>
+          <span class="pill-btn-value" id="view-toggle-label">Cells</span>
+        </button>
+      </div>
+    </div>
+    <h1>MCC 3-Week Schedule</h1>
+    <p class="meta">Generated Mon Jun 1, 2026 4:02 PM · 4 active projects · 32 tasks · Folder <code>05.21.26</code></p>
+
+    <div class="kpi-row">
+      <div class="kpi-tile">
+        <span class="kpi-label">Today</span>
+        <span class="kpi-value" id="kpi-today">10</span>
+        <span class="kpi-sub">tasks active</span>
+      </div>
+      <div class="kpi-tile">
+        <span class="kpi-label">Starts</span>
+        <span class="kpi-value" id="kpi-starts">5</span>
+        <span class="kpi-sub">next 7 days</span>
+      </div>
+      <div class="kpi-tile">
+        <span class="kpi-label">Completions</span>
+        <span class="kpi-value" id="kpi-completions">7</span>
+        <span class="kpi-sub">next 7 days</span>
+      </div>
+      <div class="kpi-tile">
+        <span class="kpi-label">Trades engaged</span>
+        <span class="kpi-value" id="kpi-trades">11</span>
+        <span class="kpi-sub">on site this week</span>
+      </div>
+      <div class="kpi-tile kpi-tile--alert" id="kpi-conflicts-tile">
+        <span class="kpi-label">Conflicts</span>
+        <span class="kpi-value" id="kpi-conflicts">1</span>
+        <span class="kpi-sub">double-booked trades</span>
+      </div>
+    </div>
+
+    <nav class="anchors">
+      <a href="#today">Today</a>
+      <a href="#this-week">This week</a>
+      <a href="#trades">Trades</a>
+      <a href="#upcoming">Upcoming</a>
+      <span class="anchors-sep"></span>
+      <a href="#project-amare-vita">Amare Vita</a><a href="#project-marcella-2">Marcella 2</a><a href="#project-o-mary">O Mary</a><a href="#project-wheeler">Wheeler</a>
+    </nav>
+    <div class="warn-banner top-warn">⚠ 1 parse issue(s): Marcella 2: no day-number columns found in row 7 (see _tools/dashboard.log)</div>
+  </div>
+</header>
+
+<section id="overview" class="collapsible" data-section="overview">
+  <button class="section-toggle" type="button" aria-expanded="true"><span class="caret"></span><h2>Today &amp; this week</h2></button>
+  <div class="section-body">
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="today">Today (<span id="today-tab-date">Jun 1, 2026</span>)</button>
+      <button class="tab-btn" data-tab="this-week">This week (<span id="this-week-range">Jun 1 – Jun 7</span>)</button>
+    </div>
+    <div id="today" class="tab-panel active">
+      <div class="today-grid"><div class="today-card"><h3><a href="#project-amare-vita">Amare Vita</a></h3><ul class="today-list"><li><span class="chip status-trade-complete">TC</span> Concrete - Footing Layout <span class="muted">— IronHorse</span></li><li><span class="chip status-trade-start">TS</span> Concrete - Footing Form <span class="muted">— IronHorse</span></li></ul></div><div class="today-card"><h3><a href="#project-marcella-2">Marcella 2</a></h3><p class="empty">Today is outside this project's schedule window.</p></div><div class="today-card"><h3><a href="#project-o-mary">O Mary</a></h3><ul class="today-list"><li><span class="chip status-trade-start">TS</span> Concrete - Footings <span class="muted">— Davis</span></li></ul></div><div class="today-card"><h3><a href="#project-wheeler">Wheeler</a></h3><ul class="today-list"><li><span class="chip status-plan">X</span> Concrete - Polish Level 02/03 <span class="muted">— RAD Concrete</span></li><li><span class="chip status-plan">X</span> Finishes - Hang Sheetrock Level 01 <span class="muted">— Precision Drywall</span></li><li><span class="chip status-trade-start">TS</span> Electrical - Bat Cave Conduit <span class="muted">— Doyle</span></li><li><span class="chip status-plan">X</span> Masonry - Chimney Stone <span class="muted">— C&amp;E Stone</span></li><li><span class="chip status-plan">X</span> Exterior Soffit <span class="muted">— Eagle Rock</span></li><li><span class="chip status-plan">X</span> Concrete - Exterior Deck <span class="muted">— GW Concrete</span></li><li><span class="chip status-plan">X</span> Excavation - Storm Drains <span class="muted">— MCC Exc</span></li></ul></div></div>
+    </div>
+    <div id="this-week" class="tab-panel">
+      <div class="table-scroll"><table class="weekgrid"><thead><tr><th>Project</th><th>Task</th><th>Trade</th><th class="day today">M<br><span class="day-num">Jun 1</span></th><th class="day">T<br><span class="day-num">Jun 2</span></th><th class="day">W<br><span class="day-num">Jun 3</span></th><th class="day">T<br><span class="day-num">Jun 4</span></th><th class="day">F<br><span class="day-num">Jun 5</span></th><th class="day weekend">S<br><span class="day-num">Jun 6</span></th><th class="day weekend">S<br><span class="day-num">Jun 7</span></th></tr></thead><tbody><tr><td><a href="#project-amare-vita">Amare Vita</a></td><td>Concrete - Footing Form</td><td class="muted">IronHorse</td><td class="day status-trade-start today">TS</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-blank weekend"></td><td class="day status-blank weekend"></td></tr><tr><td><a href="#project-amare-vita">Amare Vita</a></td><td>Concrete - Footing Layout</td><td class="muted">IronHorse</td><td class="day status-trade-complete today">TC</td><td class="day status-blank"></td><td class="day status-blank"></td><td class="day status-blank"></td><td class="day status-blank"></td><td class="day status-blank weekend"></td><td class="day status-blank weekend"></td></tr><tr><td><a href="#project-o-mary">O Mary</a></td><td>Concrete - Footings</td><td class="muted">Davis</td><td class="day status-trade-start today">TS</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-blank weekend"></td><td class="day status-blank weekend"></td></tr><tr><td><a href="#project-wheeler">Wheeler</a></td><td>Concrete - Exterior Deck</td><td class="muted">GW Concrete</td><td class="day status-plan today">X</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-blank weekend"></td><td class="day status-blank weekend"></td></tr><tr><td><a href="#project-wheeler">Wheeler</a></td><td>Concrete - Polish Level 02/03</td><td class="muted">RAD Concrete</td><td class="day status-plan today">X</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-trade-complete">TC</td><td class="day status-blank"></td><td class="day status-blank weekend"></td><td class="day status-blank weekend"></td></tr><tr><td><a href="#project-wheeler">Wheeler</a></td><td>Electrical - AV Mud Rings</td><td class="muted">Brite AV</td><td class="day status-blank today"></td><td class="day status-blank"></td><td class="day status-trade-start">TS</td><td class="day status-trade-complete">TC</td><td class="day status-blank"></td><td class="day status-blank weekend"></td><td class="day status-blank weekend"></td></tr><tr><td><a href="#project-wheeler">Wheeler</a></td><td>Electrical - Bat Cave Conduit</td><td class="muted">Doyle</td><td class="day status-trade-start today">TS</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-blank weekend"></td><td class="day status-blank weekend"></td></tr><tr><td><a href="#project-wheeler">Wheeler</a></td><td>Excavation - Storm Drains</td><td class="muted">MCC Exc</td><td class="day status-plan today">X</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-trade-complete">TC</td><td class="day status-blank weekend"></td><td class="day status-blank weekend"></td></tr><tr><td><a href="#project-wheeler">Wheeler</a></td><td>Exterior Soffit</td><td class="muted">Eagle Rock</td><td class="day status-plan today">X</td><td class="day status-plan">X</td><td class="day status-trade-complete">TC</td><td class="day status-blank"></td><td class="day status-blank"></td><td class="day status-blank weekend"></td><td class="day status-blank weekend"></td></tr><tr><td><a href="#project-wheeler">Wheeler</a></td><td>Finishes - Dog Crate Install</td><td class="muted">Principle Design</td><td class="day status-blank today"></td><td class="day status-trade-start">TS</td><td class="day status-plan">X</td><td class="day status-trade-complete">TC</td><td class="day status-blank"></td><td class="day status-blank weekend"></td><td class="day status-blank weekend"></td></tr><tr><td><a href="#project-wheeler">Wheeler</a></td><td>Finishes - Hang Sheetrock Level 01</td><td class="muted">Precision Drywall</td><td class="day status-plan today">X</td><td class="day status-trade-complete">TC</td><td class="day status-blank"></td><td class="day status-blank"></td><td class="day status-blank"></td><td class="day status-blank weekend"></td><td class="day status-blank weekend"></td></tr><tr><td><a href="#project-wheeler">Wheeler</a></td><td>Masonry - Chimney Stone</td><td class="muted">C&amp;E Stone</td><td class="day status-plan today">X</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-plan">X</td><td class="day status-blank weekend"></td><td class="day status-blank weekend"></td></tr></tbody></table></div>
+    </div>
+  </div>
+</section>
+
+<section id="trades" class="collapsible collapsed" data-section="trades">
+  <button class="section-toggle" type="button" aria-expanded="false"><span class="caret"></span><h2>Trade utilization</h2></button>
+  <div class="section-body">
+    <p class="meta">Each contractor's day-slots across all parsed projects. <strong>Days in look-ahead</strong> = total scheduled days across the full 3-to-5 week window of the schedule (can be much more than 7). <strong>Days this week</strong> = subset falling Mon–Sun of the current week (always 0–7). Conflicts (same trade at multiple projects on the same day) are flagged.</p>
+    <div id="trades-body"><div class="contractor"><h4>Brite AV <span class="muted small">(2 days in the 3–5 week look-ahead, 2 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-wheeler">Wheeler</a></td><td class="num">2</td><td class="num">2</td><td class="muted">Jun 3 – Jun 4</td></tr></tbody></table></div><div class="contractor"><h4>C&amp;E Stone <span class="muted small">(24 days in the 3–5 week look-ahead, 5 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-wheeler">Wheeler</a></td><td class="num">24</td><td class="num">5</td><td class="muted">May 26 – Jun 26</td></tr></tbody></table></div><div class="contractor"><h4>Davis <span class="muted small">(17 days in the 3–5 week look-ahead, 5 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-o-mary">O Mary</a></td><td class="num">17</td><td class="num">5</td><td class="muted">Jun 1 – Jun 23</td></tr></tbody></table></div><div class="contractor"><h4>Doyle <span class="muted small">(8 days in the 3–5 week look-ahead, 5 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-wheeler">Wheeler</a></td><td class="num">8</td><td class="num">5</td><td class="muted">May 26 – Jun 9</td></tr></tbody></table></div><div class="contractor"><h4>Eagle Rock <span class="muted small">(7 days in the 3–5 week look-ahead, 3 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-wheeler">Wheeler</a></td><td class="num">7</td><td class="num">3</td><td class="muted">May 26 – Jun 3</td></tr></tbody></table></div><div class="contractor"><h4>GW Concrete <span class="muted small">(24 days in the 3–5 week look-ahead, 5 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-wheeler">Wheeler</a></td><td class="num">24</td><td class="num">5</td><td class="muted">May 26 – Jun 26</td></tr></tbody></table></div><div class="contractor"><h4>IronHorse <span class="muted small">(25 days in the 3–5 week look-ahead, 5 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-amare-vita">Amare Vita</a></td><td class="num">25</td><td class="num">5</td><td class="muted">May 25 – Jun 26</td></tr></tbody></table></div><div class="contractor"><h4>MCC Exc <span class="muted small">(14 days in the 3–5 week look-ahead, 5 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-wheeler">Wheeler</a></td><td class="num">14</td><td class="num">5</td><td class="muted">May 26 – Jun 12</td></tr></tbody></table></div><div class="contractor"><h4>Precision Drywall <span class="muted small">(5 days in the 3–5 week look-ahead, 2 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-wheeler">Wheeler</a></td><td class="num">5</td><td class="num">2</td><td class="muted">May 27 – Jun 2</td></tr></tbody></table></div><div class="contractor"><h4>Principle Design <span class="muted small">(3 days in the 3–5 week look-ahead, 3 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-wheeler">Wheeler</a></td><td class="num">3</td><td class="num">3</td><td class="muted">Jun 2 – Jun 4</td></tr></tbody></table></div><div class="contractor"><h4>RAD Concrete <span class="muted small">(8 days in the 3–5 week look-ahead, 4 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-wheeler">Wheeler</a></td><td class="num">8</td><td class="num">4</td><td class="muted">May 26 – Jun 4</td></tr></tbody></table></div><details class="idle"><summary>Idle this week (8 contractors)</summary><div class="contractor"><h4>Anderson <span class="muted small">(1 day in the 3–5 week look-ahead, 0 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-amare-vita">Amare Vita</a></td><td class="num">1</td><td class="num">0</td><td class="muted">May 25 – May 25</td></tr></tbody></table></div><div class="contractor"><h4>Arches <span class="muted small">(2 days in the 3–5 week look-ahead, 0 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-wheeler">Wheeler</a></td><td class="num">2</td><td class="num">0</td><td class="muted">May 26 – May 27</td></tr></tbody></table></div><div class="contractor"><h4>Barragan <span class="muted small">(12 days in the 3–5 week look-ahead, 0 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-wheeler">Wheeler</a></td><td class="num">12</td><td class="num">0</td><td class="muted">Jun 10 – Jun 26</td></tr></tbody></table></div><div class="contractor"><h4>BTM <span class="muted small">(10 days in the 3–5 week look-ahead, 0 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-o-mary">O Mary</a></td><td class="num">10</td><td class="num">0</td><td class="muted">May 26 – Jun 19</td></tr></tbody></table></div><div class="contractor"><h4>Holladay City <span class="muted small">(1 day in the 3–5 week look-ahead, 0 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-amare-vita">Amare Vita</a></td><td class="num">1</td><td class="num">0</td><td class="muted">May 26 – May 26</td></tr></tbody></table></div><div class="contractor"><h4>KJ Tile <span class="muted small">(10 days in the 3–5 week look-ahead, 0 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-wheeler">Wheeler</a></td><td class="num">10</td><td class="num">0</td><td class="muted">Jun 15 – Jun 26</td></tr></tbody></table></div><div class="contractor"><h4>RedoubtX <span class="muted small">(1 day in the 3–5 week look-ahead, 0 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-amare-vita">Amare Vita</a></td><td class="num">1</td><td class="num">0</td><td class="muted">May 26 – May 26</td></tr></tbody></table></div><div class="contractor has-conflict"><h4>RMWP <span class="badge badge-warn" title="Same contractor at multiple projects on the same day">⚠ overlapping May 27</span> <span class="muted small">(1 day in the 3–5 week look-ahead, 0 of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody><tr><td><a href="#project-amare-vita">Amare Vita</a></td><td class="num">1</td><td class="num">0</td><td class="muted">May 27 – May 27</td></tr><tr><td><a href="#project-o-mary">O Mary</a></td><td class="num">1</td><td class="num">0</td><td class="muted">May 27 – May 27</td></tr></tbody></table></div></details></div>
+  </div>
+</section>
+
+<section id="upcoming" class="collapsible" data-section="upcoming">
+  <button class="section-toggle" type="button" aria-expanded="true"><span class="caret"></span><h2>Upcoming milestones</h2></button>
+  <div class="section-body">
+    <p class="meta">Starts and completions in the next 7 days, across every project.</p>
+    <div class="upcoming-grid"><div class="upcoming-col"><h3>Starts (next 7 days) (5)</h3><table class="upcoming-table"><thead><tr><th>Date</th><th>Project</th><th>Task</th><th>Trade</th><th>Code</th></tr></thead><tbody><tr><td class="nowrap">Mon Jun 1</td><td><a href="#project-amare-vita">Amare Vita</a></td><td>Concrete - Footing Form</td><td class="muted">IronHorse</td><td><span class="chip status-trade-start">TS</span></td></tr><tr><td class="nowrap">Mon Jun 1</td><td><a href="#project-o-mary">O Mary</a></td><td>Concrete - Footings</td><td class="muted">Davis</td><td><span class="chip status-trade-start">TS</span></td></tr><tr><td class="nowrap">Mon Jun 1</td><td><a href="#project-wheeler">Wheeler</a></td><td>Electrical - Bat Cave Conduit</td><td class="muted">Doyle</td><td><span class="chip status-trade-start">TS</span></td></tr><tr><td class="nowrap">Tue Jun 2</td><td><a href="#project-wheeler">Wheeler</a></td><td>Finishes - Dog Crate Install</td><td class="muted">Principle Design</td><td><span class="chip status-trade-start">TS</span></td></tr><tr><td class="nowrap">Wed Jun 3</td><td><a href="#project-wheeler">Wheeler</a></td><td>Electrical - AV Mud Rings</td><td class="muted">Brite AV</td><td><span class="chip status-trade-start">TS</span></td></tr></tbody></table></div><div class="upcoming-col"><h3>Completions (next 7 days) (7)</h3><table class="upcoming-table"><thead><tr><th>Date</th><th>Project</th><th>Task</th><th>Trade</th><th>Code</th></tr></thead><tbody><tr><td class="nowrap">Mon Jun 1</td><td><a href="#project-amare-vita">Amare Vita</a></td><td>Concrete - Footing Layout</td><td class="muted">IronHorse</td><td><span class="chip status-trade-complete">TC</span></td></tr><tr><td class="nowrap">Tue Jun 2</td><td><a href="#project-wheeler">Wheeler</a></td><td>Finishes - Hang Sheetrock Level 01</td><td class="muted">Precision Drywall</td><td><span class="chip status-trade-complete">TC</span></td></tr><tr><td class="nowrap">Wed Jun 3</td><td><a href="#project-wheeler">Wheeler</a></td><td>Exterior Soffit</td><td class="muted">Eagle Rock</td><td><span class="chip status-trade-complete">TC</span></td></tr><tr><td class="nowrap">Thu Jun 4</td><td><a href="#project-wheeler">Wheeler</a></td><td>Concrete - Polish Level 02/03</td><td class="muted">RAD Concrete</td><td><span class="chip status-trade-complete">TC</span></td></tr><tr><td class="nowrap">Thu Jun 4</td><td><a href="#project-wheeler">Wheeler</a></td><td>Electrical - AV Mud Rings</td><td class="muted">Brite AV</td><td><span class="chip status-trade-complete">TC</span></td></tr><tr><td class="nowrap">Thu Jun 4</td><td><a href="#project-wheeler">Wheeler</a></td><td>Finishes - Dog Crate Install</td><td class="muted">Principle Design</td><td><span class="chip status-trade-complete">TC</span></td></tr><tr><td class="nowrap">Fri Jun 5</td><td><a href="#project-wheeler">Wheeler</a></td><td>Excavation - Storm Drains</td><td class="muted">MCC Exc</td><td><span class="chip status-trade-complete">TC</span></td></tr></tbody></table></div></div>
+  </div>
+</section>
+
+<section class="projects collapsible" id="projects" data-section="projects">
+  <button class="section-toggle" type="button" aria-expanded="true"><span class="caret"></span><h2>Projects</h2></button>
+  <div class="section-body">
+    
+<article id="project-amare-vita" class="project-card">
+  <header class="project-header">
+    <h2>Amare Vita</h2>
+    <p class="meta">May 24, 2026 – Jun 27, 2026 · 11 tasks · 5 trades · <span class="muted">MCC 3 Week Schedule Amare Vita 5.2126.xlsx</span></p>
+    
+  </header>
+  <div class="gantt-scroll">
+    <table class="gantt">
+      <thead>
+        <tr class="day-letters"><th class="task-col">Task</th><th class="contractor-col">Trade</th><th class="day weekend" data-date="2026-05-24">S</th><th class="day" data-date="2026-05-25">M</th><th class="day" data-date="2026-05-26">T</th><th class="day" data-date="2026-05-27">W</th><th class="day" data-date="2026-05-28">T</th><th class="day" data-date="2026-05-29">F</th><th class="day weekend" data-date="2026-05-30">S</th><th class="day weekend" data-date="2026-05-31">S</th><th class="day today" data-date="2026-06-01">M</th><th class="day" data-date="2026-06-02">T</th><th class="day" data-date="2026-06-03">W</th><th class="day" data-date="2026-06-04">T</th><th class="day" data-date="2026-06-05">F</th><th class="day weekend" data-date="2026-06-06">S</th><th class="day weekend" data-date="2026-06-07">S</th><th class="day" data-date="2026-06-08">M</th><th class="day" data-date="2026-06-09">T</th><th class="day" data-date="2026-06-10">W</th><th class="day" data-date="2026-06-11">T</th><th class="day" data-date="2026-06-12">F</th><th class="day weekend" data-date="2026-06-13">S</th><th class="day weekend" data-date="2026-06-14">S</th><th class="day" data-date="2026-06-15">M</th><th class="day" data-date="2026-06-16">T</th><th class="day" data-date="2026-06-17">W</th><th class="day" data-date="2026-06-18">T</th><th class="day" data-date="2026-06-19">F</th><th class="day weekend" data-date="2026-06-20">S</th><th class="day weekend" data-date="2026-06-21">S</th><th class="day" data-date="2026-06-22">M</th><th class="day" data-date="2026-06-23">T</th><th class="day" data-date="2026-06-24">W</th><th class="day" data-date="2026-06-25">T</th><th class="day" data-date="2026-06-26">F</th><th class="day weekend" data-date="2026-06-27">S</th></tr>
+        <tr class="day-numbers"><th class="task-col"></th><th class="contractor-col"></th><th class="day weekend" data-date="2026-05-24">24<span class="month">May</span></th><th class="day" data-date="2026-05-25">25</th><th class="day" data-date="2026-05-26">26</th><th class="day" data-date="2026-05-27">27</th><th class="day" data-date="2026-05-28">28</th><th class="day" data-date="2026-05-29">29</th><th class="day weekend" data-date="2026-05-30">30</th><th class="day weekend" data-date="2026-05-31">31</th><th class="day today" data-date="2026-06-01">1<span class="month">Jun</span></th><th class="day" data-date="2026-06-02">2<span class="month">Jun</span></th><th class="day" data-date="2026-06-03">3<span class="month">Jun</span></th><th class="day" data-date="2026-06-04">4<span class="month">Jun</span></th><th class="day" data-date="2026-06-05">5<span class="month">Jun</span></th><th class="day weekend" data-date="2026-06-06">6<span class="month">Jun</span></th><th class="day weekend" data-date="2026-06-07">7<span class="month">Jun</span></th><th class="day" data-date="2026-06-08">8</th><th class="day" data-date="2026-06-09">9</th><th class="day" data-date="2026-06-10">10</th><th class="day" data-date="2026-06-11">11</th><th class="day" data-date="2026-06-12">12</th><th class="day weekend" data-date="2026-06-13">13</th><th class="day weekend" data-date="2026-06-14">14</th><th class="day" data-date="2026-06-15">15</th><th class="day" data-date="2026-06-16">16</th><th class="day" data-date="2026-06-17">17</th><th class="day" data-date="2026-06-18">18</th><th class="day" data-date="2026-06-19">19</th><th class="day weekend" data-date="2026-06-20">20</th><th class="day weekend" data-date="2026-06-21">21</th><th class="day" data-date="2026-06-22">22</th><th class="day" data-date="2026-06-23">23</th><th class="day" data-date="2026-06-24">24</th><th class="day" data-date="2026-06-25">25</th><th class="day" data-date="2026-06-26">26</th><th class="day weekend" data-date="2026-06-27">27</th></tr>
+      </thead>
+      <tbody><tr class="task pal-0"><th class="task-col">Plumbing - Sub Rough</th><th class="contractor-col">Anderson</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-plan" data-date="2026-05-25">X</td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-1"><th class="task-col">Inspection - Plumbing Sub Rough</th><th class="contractor-col">Holladay City</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank" data-date="2026-05-25"></td><td class="day status-plan" data-date="2026-05-26">X</td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-2"><th class="task-col">Backfill - Sub Rough Plumbing</th><th class="contractor-col">RedoubtX</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-annotation" data-date="2026-05-25">L</td><td class="day status-plan" data-date="2026-05-26">X</td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-3"><th class="task-col">Vapor Barrier</th><th class="contractor-col">RMWP</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-annotation" data-date="2026-05-25">I</td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-plan" data-date="2026-05-27">X</td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-4"><th class="task-col">Concrete - Slab Prep</th><th class="contractor-col">IronHorse</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-delayed" data-date="2026-05-25">D</td><td class="day status-trade-start" data-date="2026-05-26">TS</td><td class="day status-plan" data-date="2026-05-27">X</td><td class="day status-plan" data-date="2026-05-28">X</td><td class="day status-trade-complete" data-date="2026-05-29">TC</td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-5"><th class="task-col">Concrete - Footing Layout</th><th class="contractor-col">IronHorse</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-annotation" data-date="2026-05-25">A</td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-trade-start" data-date="2026-05-28">TS</td><td class="day status-plan" data-date="2026-05-29">X</td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-trade-complete today" data-date="2026-06-01">TC</td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-0"><th class="task-col">Concrete - Footing Form</th><th class="contractor-col">IronHorse</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-annotation" data-date="2026-05-25">Y</td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-trade-start today" data-date="2026-06-01">TS</td><td class="day status-plan" data-date="2026-06-02">X</td><td class="day status-plan" data-date="2026-06-03">X</td><td class="day status-plan" data-date="2026-06-04">X</td><td class="day status-plan" data-date="2026-06-05">X</td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-plan" data-date="2026-06-08">X</td><td class="day status-plan" data-date="2026-06-09">X</td><td class="day status-plan" data-date="2026-06-10">X</td><td class="day status-plan" data-date="2026-06-11">X</td><td class="day status-plan" data-date="2026-06-12">X</td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-plan" data-date="2026-06-15">X</td><td class="day status-plan" data-date="2026-06-16">X</td><td class="day status-trade-complete" data-date="2026-06-17">TC</td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-1"><th class="task-col">Concrete - Slab Rebar</th><th class="contractor-col">IronHorse</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank" data-date="2026-05-25"></td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-trade-start" data-date="2026-06-08">TS</td><td class="day status-plan" data-date="2026-06-09">X</td><td class="day status-plan" data-date="2026-06-10">X</td><td class="day status-plan" data-date="2026-06-11">X</td><td class="day status-plan" data-date="2026-06-12">X</td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-plan" data-date="2026-06-15">X</td><td class="day status-plan" data-date="2026-06-16">X</td><td class="day status-trade-complete" data-date="2026-06-17">TC</td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-2"><th class="task-col">Concrete - Slab Concrete Pour</th><th class="contractor-col">IronHorse</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank" data-date="2026-05-25"></td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-trade-start" data-date="2026-06-08">TS</td><td class="day status-trade-complete" data-date="2026-06-09">TC</td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-trade-start" data-date="2026-06-15">TS</td><td class="day status-trade-complete" data-date="2026-06-16">TC</td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-trade-start" data-date="2026-06-22">TS</td><td class="day status-trade-complete" data-date="2026-06-23">TC</td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-3"><th class="task-col">Concrete - Foundation Rebar</th><th class="contractor-col">IronHorse</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank" data-date="2026-05-25"></td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-trade-start" data-date="2026-06-15">TS</td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-4"><th class="task-col">Concrete - Foudnation Prep</th><th class="contractor-col">IronHorse</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank" data-date="2026-05-25"></td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-trade-start" data-date="2026-06-16">TS</td><td class="day status-plan" data-date="2026-06-17">X</td><td class="day status-plan" data-date="2026-06-18">X</td><td class="day status-plan" data-date="2026-06-19">X</td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-plan" data-date="2026-06-22">X</td><td class="day status-plan" data-date="2026-06-23">X</td><td class="day status-plan" data-date="2026-06-24">X</td><td class="day status-plan" data-date="2026-06-25">X</td><td class="day status-plan" data-date="2026-06-26">X</td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="section-header"><th colspan="37">Inspection - Foundation <span class="muted">— Holladay City</span></th></tr><tr class="section-header"><th colspan="37">Concrete - Foundation Pour <span class="muted">— IronHorse</span></th></tr><tr class="section-header"><th colspan="37">Concrete - Foundation Strip and Cleanup <span class="muted">— IronHorse</span></th></tr><tr class="section-header"><th colspan="37">Waterproofing <span class="muted">— RMWP</span></th></tr><tr class="section-header"><th colspan="37">Backfill - <span class="muted">— RedoubtX</span></th></tr><tr class="section-header"><th colspan="37">Framing - Layout</th></tr><tr class="section-header"><th colspan="37">Framing - Material Delivery</th></tr><tr class="section-header"><th colspan="37">Framing Start</th></tr></tbody>
+    </table>
+    <div class="today-marker" aria-hidden="true">
+      <span class="today-marker-flag">Today</span>
+    </div>
+  </div>
+  <div class="gantt-stack"><div class="stack-task"><div class="stack-title">Plumbing - Sub Rough <span class="muted">— Anderson</span></div><div class="stack-dates">May 25 (X)</div></div><div class="stack-task"><div class="stack-title">Inspection - Plumbing Sub Rough <span class="muted">— Holladay City</span></div><div class="stack-dates">May 26 (X)</div></div><div class="stack-task"><div class="stack-title">Backfill - Sub Rough Plumbing <span class="muted">— RedoubtX</span></div><div class="stack-dates">May 26 (X)</div></div><div class="stack-task"><div class="stack-title">Vapor Barrier <span class="muted">— RMWP</span></div><div class="stack-dates">May 27 (X)</div></div><div class="stack-task"><div class="stack-title">Concrete - Slab Prep <span class="muted">— IronHorse</span></div><div class="stack-dates">May 25 (D), May 26 (TS), May 27–May 28 (X), May 29 (TC)</div></div><div class="stack-task"><div class="stack-title">Concrete - Footing Layout <span class="muted">— IronHorse</span></div><div class="stack-dates">May 28 (TS), May 29 (X), Jun 1 (TC)</div></div><div class="stack-task"><div class="stack-title">Concrete - Footing Form <span class="muted">— IronHorse</span></div><div class="stack-dates">Jun 1 (TS), Jun 2–Jun 5 (X), Jun 8–Jun 12 (X), Jun 15–Jun 16 (X), Jun 17 (TC)</div></div><div class="stack-task"><div class="stack-title">Concrete - Slab Rebar <span class="muted">— IronHorse</span></div><div class="stack-dates">Jun 8 (TS), Jun 9–Jun 12 (X), Jun 15–Jun 16 (X), Jun 17 (TC)</div></div><div class="stack-task"><div class="stack-title">Concrete - Slab Concrete Pour <span class="muted">— IronHorse</span></div><div class="stack-dates">Jun 8 (TS), Jun 9 (TC), Jun 15 (TS), Jun 16 (TC), Jun 22 (TS), Jun 23 (TC)</div></div><div class="stack-task"><div class="stack-title">Concrete - Foundation Rebar <span class="muted">— IronHorse</span></div><div class="stack-dates">Jun 15 (TS)</div></div><div class="stack-task"><div class="stack-title">Concrete - Foudnation Prep <span class="muted">— IronHorse</span></div><div class="stack-dates">Jun 16 (TS), Jun 17–Jun 19 (X), Jun 22–Jun 26 (X)</div></div><div class="stack-section">Inspection - Foundation <span class="muted">— Holladay City</span></div><div class="stack-section">Concrete - Foundation Pour <span class="muted">— IronHorse</span></div><div class="stack-section">Concrete - Foundation Strip and Cleanup <span class="muted">— IronHorse</span></div><div class="stack-section">Waterproofing <span class="muted">— RMWP</span></div><div class="stack-section">Backfill - <span class="muted">— RedoubtX</span></div><div class="stack-section">Framing - Layout</div><div class="stack-section">Framing - Material Delivery</div><div class="stack-section">Framing Start</div></div>
+</article>
+
+
+<article id="project-marcella-2" class="project-card">
+  <header class="project-header">
+    <h2>Marcella 2</h2>
+    <p class="meta"> · 0 tasks · 0 trades · <span class="muted">MCC 3 Week Schedule Marcella 2 5.2126.xlsx</span></p>
+    <div class="warn-banner">⚠ no day-number columns found in row 7</div>
+  </header>
+  <div class="gantt-scroll">
+    <table class="gantt">
+      <thead>
+        <tr class="day-letters"><th class="task-col">Task</th><th class="contractor-col">Trade</th></tr>
+        <tr class="day-numbers"><th class="task-col"></th><th class="contractor-col"></th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <div class="today-marker" aria-hidden="true">
+      <span class="today-marker-flag">Today</span>
+    </div>
+  </div>
+  <div class="gantt-stack"></div>
+</article>
+
+
+<article id="project-o-mary" class="project-card">
+  <header class="project-header">
+    <h2>O Mary</h2>
+    <p class="meta">May 24, 2026 – Jun 27, 2026 · 6 tasks · 3 trades · <span class="muted">MCC 3 Week Schedule O Mary 5.2126.xlsx</span></p>
+    
+  </header>
+  <div class="gantt-scroll">
+    <table class="gantt">
+      <thead>
+        <tr class="day-letters"><th class="task-col">Task</th><th class="contractor-col">Trade</th><th class="day weekend" data-date="2026-05-24">S</th><th class="day holiday" data-date="2026-05-25">M</th><th class="day" data-date="2026-05-26">T</th><th class="day" data-date="2026-05-27">W</th><th class="day" data-date="2026-05-28">T</th><th class="day" data-date="2026-05-29">F</th><th class="day weekend" data-date="2026-05-30">S</th><th class="day weekend" data-date="2026-05-31">S</th><th class="day today" data-date="2026-06-01">M</th><th class="day" data-date="2026-06-02">T</th><th class="day" data-date="2026-06-03">W</th><th class="day" data-date="2026-06-04">T</th><th class="day" data-date="2026-06-05">F</th><th class="day weekend" data-date="2026-06-06">S</th><th class="day weekend" data-date="2026-06-07">S</th><th class="day" data-date="2026-06-08">M</th><th class="day" data-date="2026-06-09">T</th><th class="day" data-date="2026-06-10">W</th><th class="day" data-date="2026-06-11">T</th><th class="day" data-date="2026-06-12">F</th><th class="day weekend" data-date="2026-06-13">S</th><th class="day weekend" data-date="2026-06-14">S</th><th class="day" data-date="2026-06-15">M</th><th class="day" data-date="2026-06-16">T</th><th class="day" data-date="2026-06-17">W</th><th class="day" data-date="2026-06-18">T</th><th class="day" data-date="2026-06-19">F</th><th class="day weekend" data-date="2026-06-20">S</th><th class="day weekend" data-date="2026-06-21">S</th><th class="day" data-date="2026-06-22">M</th><th class="day" data-date="2026-06-23">T</th><th class="day" data-date="2026-06-24">W</th><th class="day" data-date="2026-06-25">T</th><th class="day" data-date="2026-06-26">F</th><th class="day weekend" data-date="2026-06-27">S</th></tr>
+        <tr class="day-numbers"><th class="task-col"></th><th class="contractor-col"></th><th class="day weekend" data-date="2026-05-24">24<span class="month">May</span></th><th class="day holiday" data-date="2026-05-25">25<span class="holiday-tag">Hol</span></th><th class="day" data-date="2026-05-26">26</th><th class="day" data-date="2026-05-27">27</th><th class="day" data-date="2026-05-28">28</th><th class="day" data-date="2026-05-29">29</th><th class="day weekend" data-date="2026-05-30">30</th><th class="day weekend" data-date="2026-05-31">31</th><th class="day today" data-date="2026-06-01">1<span class="month">Jun</span></th><th class="day" data-date="2026-06-02">2<span class="month">Jun</span></th><th class="day" data-date="2026-06-03">3<span class="month">Jun</span></th><th class="day" data-date="2026-06-04">4<span class="month">Jun</span></th><th class="day" data-date="2026-06-05">5<span class="month">Jun</span></th><th class="day weekend" data-date="2026-06-06">6<span class="month">Jun</span></th><th class="day weekend" data-date="2026-06-07">7<span class="month">Jun</span></th><th class="day" data-date="2026-06-08">8</th><th class="day" data-date="2026-06-09">9</th><th class="day" data-date="2026-06-10">10</th><th class="day" data-date="2026-06-11">11</th><th class="day" data-date="2026-06-12">12</th><th class="day weekend" data-date="2026-06-13">13</th><th class="day weekend" data-date="2026-06-14">14</th><th class="day" data-date="2026-06-15">15</th><th class="day" data-date="2026-06-16">16</th><th class="day" data-date="2026-06-17">17</th><th class="day" data-date="2026-06-18">18</th><th class="day" data-date="2026-06-19">19</th><th class="day weekend" data-date="2026-06-20">20</th><th class="day weekend" data-date="2026-06-21">21</th><th class="day" data-date="2026-06-22">22</th><th class="day" data-date="2026-06-23">23</th><th class="day" data-date="2026-06-24">24</th><th class="day" data-date="2026-06-25">25</th><th class="day" data-date="2026-06-26">26</th><th class="day weekend" data-date="2026-06-27">27</th></tr>
+      </thead>
+      <tbody><tr class="task pal-0 has-comment" data-comment="Excavation for 2nd phase of footing"><th class="task-col">Excavation - Grade for Footings<span class="comment-dot" aria-label="Has comment"></span></th><th class="contractor-col">BTM</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-trade-start" data-date="2026-05-26">TS</td><td class="day status-plan" data-date="2026-05-27">X</td><td class="day status-plan" data-date="2026-05-28">X</td><td class="day status-plan" data-date="2026-05-29">X</td><td class="day status-plan weekend" data-date="2026-05-30">X</td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-1 has-comment" data-comment="Ongoing backfill"><th class="task-col">Backfill<span class="comment-dot" aria-label="Has comment"></span></th><th class="contractor-col">BTM</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-plan" data-date="2026-05-26">X</td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-plan" data-date="2026-06-15">X</td><td class="day status-plan" data-date="2026-06-16">X</td><td class="day status-plan" data-date="2026-06-17">X</td><td class="day status-plan" data-date="2026-06-18">X</td><td class="day status-plan" data-date="2026-06-19">X</td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-2 has-comment" data-comment="Start 2nd phase of footing"><th class="task-col">Concrete - Footings<span class="comment-dot" aria-label="Has comment"></span></th><th class="contractor-col">Davis</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-trade-start today" data-date="2026-06-01">TS</td><td class="day status-plan" data-date="2026-06-02">X</td><td class="day status-plan" data-date="2026-06-03">X</td><td class="day status-plan" data-date="2026-06-04">X</td><td class="day status-plan" data-date="2026-06-05">X</td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-3 has-comment" data-comment="Start 2nd phase of walls"><th class="task-col">Concrete - Walls<span class="comment-dot" aria-label="Has comment"></span></th><th class="contractor-col">Davis</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-trade-start" data-date="2026-06-08">TS</td><td class="day status-plan" data-date="2026-06-09">X</td><td class="day status-plan" data-date="2026-06-10">X</td><td class="day status-plan" data-date="2026-06-11">X</td><td class="day status-plan" data-date="2026-06-12">X</td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-plan" data-date="2026-06-15">X</td><td class="day status-plan" data-date="2026-06-16">X</td><td class="day status-plan" data-date="2026-06-17">X</td><td class="day status-plan" data-date="2026-06-18">X</td><td class="day status-plan" data-date="2026-06-19">X</td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-plan" data-date="2026-06-22">X</td><td class="day status-plan" data-date="2026-06-23">X</td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-4 has-comment" data-comment="Ongoing Waterproofing"><th class="task-col">Waterproofing<span class="comment-dot" aria-label="Has comment"></span></th><th class="contractor-col">RMWP</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-plan" data-date="2026-05-27">X</td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-5 has-comment" data-comment="Drains as needed"><th class="task-col">Excavation - Footing Drains<span class="comment-dot" aria-label="Has comment"></span></th><th class="contractor-col">BTM</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-plan" data-date="2026-05-27">X</td><td class="day status-plan" data-date="2026-05-28">X</td><td class="day status-plan" data-date="2026-05-29">X</td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr></tbody>
+    </table>
+    <div class="today-marker" aria-hidden="true">
+      <span class="today-marker-flag">Today</span>
+    </div>
+  </div>
+  <div class="gantt-stack"><div class="stack-task"><div class="stack-title">Excavation - Grade for Footings <span class="muted">— BTM</span></div><div class="stack-dates">May 26 (TS), May 27–May 30 (X)</div><div class="stack-comment">Excavation for 2nd phase of footing</div></div><div class="stack-task"><div class="stack-title">Backfill <span class="muted">— BTM</span></div><div class="stack-dates">May 26 (X), Jun 15–Jun 19 (X)</div><div class="stack-comment">Ongoing backfill</div></div><div class="stack-task"><div class="stack-title">Concrete - Footings <span class="muted">— Davis</span></div><div class="stack-dates">Jun 1 (TS), Jun 2–Jun 5 (X)</div><div class="stack-comment">Start 2nd phase of footing</div></div><div class="stack-task"><div class="stack-title">Concrete - Walls <span class="muted">— Davis</span></div><div class="stack-dates">Jun 8 (TS), Jun 9–Jun 12 (X), Jun 15–Jun 19 (X), Jun 22–Jun 23 (X)</div><div class="stack-comment">Start 2nd phase of walls</div></div><div class="stack-task"><div class="stack-title">Waterproofing <span class="muted">— RMWP</span></div><div class="stack-dates">May 27 (X)</div><div class="stack-comment">Ongoing Waterproofing</div></div><div class="stack-task"><div class="stack-title">Excavation - Footing Drains <span class="muted">— BTM</span></div><div class="stack-dates">May 27–May 29 (X)</div><div class="stack-comment">Drains as needed</div></div></div>
+</article>
+
+
+<article id="project-wheeler" class="project-card">
+  <header class="project-header">
+    <h2>Wheeler</h2>
+    <p class="meta">May 24, 2026 – Jun 27, 2026 · 15 tasks · 13 trades · <span class="muted">MCC 3 Week Schedule Wheeler 5.2126.xlsx</span></p>
+    
+  </header>
+  <div class="gantt-scroll">
+    <table class="gantt">
+      <thead>
+        <tr class="day-letters"><th class="task-col">Task</th><th class="contractor-col">Trade</th><th class="day weekend" data-date="2026-05-24">S</th><th class="day holiday" data-date="2026-05-25">M</th><th class="day" data-date="2026-05-26">T</th><th class="day" data-date="2026-05-27">W</th><th class="day" data-date="2026-05-28">T</th><th class="day" data-date="2026-05-29">F</th><th class="day weekend" data-date="2026-05-30">S</th><th class="day weekend" data-date="2026-05-31">S</th><th class="day today" data-date="2026-06-01">M</th><th class="day" data-date="2026-06-02">T</th><th class="day" data-date="2026-06-03">W</th><th class="day" data-date="2026-06-04">T</th><th class="day" data-date="2026-06-05">F</th><th class="day weekend" data-date="2026-06-06">S</th><th class="day weekend" data-date="2026-06-07">S</th><th class="day" data-date="2026-06-08">M</th><th class="day" data-date="2026-06-09">T</th><th class="day" data-date="2026-06-10">W</th><th class="day" data-date="2026-06-11">T</th><th class="day" data-date="2026-06-12">F</th><th class="day weekend" data-date="2026-06-13">S</th><th class="day weekend" data-date="2026-06-14">S</th><th class="day" data-date="2026-06-15">M</th><th class="day" data-date="2026-06-16">T</th><th class="day" data-date="2026-06-17">W</th><th class="day" data-date="2026-06-18">T</th><th class="day" data-date="2026-06-19">F</th><th class="day weekend" data-date="2026-06-20">S</th><th class="day weekend" data-date="2026-06-21">S</th><th class="day" data-date="2026-06-22">M</th><th class="day" data-date="2026-06-23">T</th><th class="day" data-date="2026-06-24">W</th><th class="day" data-date="2026-06-25">T</th><th class="day" data-date="2026-06-26">F</th><th class="day weekend" data-date="2026-06-27">S</th></tr>
+        <tr class="day-numbers"><th class="task-col"></th><th class="contractor-col"></th><th class="day weekend" data-date="2026-05-24">24<span class="month">May</span></th><th class="day holiday" data-date="2026-05-25">25<span class="holiday-tag">Hol</span></th><th class="day" data-date="2026-05-26">26</th><th class="day" data-date="2026-05-27">27</th><th class="day" data-date="2026-05-28">28</th><th class="day" data-date="2026-05-29">29</th><th class="day weekend" data-date="2026-05-30">30</th><th class="day weekend" data-date="2026-05-31">31</th><th class="day today" data-date="2026-06-01">1<span class="month">Jun</span></th><th class="day" data-date="2026-06-02">2<span class="month">Jun</span></th><th class="day" data-date="2026-06-03">3<span class="month">Jun</span></th><th class="day" data-date="2026-06-04">4<span class="month">Jun</span></th><th class="day" data-date="2026-06-05">5<span class="month">Jun</span></th><th class="day weekend" data-date="2026-06-06">6<span class="month">Jun</span></th><th class="day weekend" data-date="2026-06-07">7<span class="month">Jun</span></th><th class="day" data-date="2026-06-08">8</th><th class="day" data-date="2026-06-09">9</th><th class="day" data-date="2026-06-10">10</th><th class="day" data-date="2026-06-11">11</th><th class="day" data-date="2026-06-12">12</th><th class="day weekend" data-date="2026-06-13">13</th><th class="day weekend" data-date="2026-06-14">14</th><th class="day" data-date="2026-06-15">15</th><th class="day" data-date="2026-06-16">16</th><th class="day" data-date="2026-06-17">17</th><th class="day" data-date="2026-06-18">18</th><th class="day" data-date="2026-06-19">19</th><th class="day weekend" data-date="2026-06-20">20</th><th class="day weekend" data-date="2026-06-21">21</th><th class="day" data-date="2026-06-22">22</th><th class="day" data-date="2026-06-23">23</th><th class="day" data-date="2026-06-24">24</th><th class="day" data-date="2026-06-25">25</th><th class="day" data-date="2026-06-26">26</th><th class="day weekend" data-date="2026-06-27">27</th></tr>
+      </thead>
+      <tbody><tr class="task pal-0"><th class="task-col">Concrete - Polish Level 02/03</th><th class="contractor-col">RAD Concrete</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-plan" data-date="2026-05-26">X</td><td class="day status-plan" data-date="2026-05-27">X</td><td class="day status-plan" data-date="2026-05-28">X</td><td class="day status-plan" data-date="2026-05-29">X</td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-plan today" data-date="2026-06-01">X</td><td class="day status-plan" data-date="2026-06-02">X</td><td class="day status-plan" data-date="2026-06-03">X</td><td class="day status-trade-complete" data-date="2026-06-04">TC</td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-1"><th class="task-col">Welding - Elevator Shims</th><th class="contractor-col">Arches</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-plan" data-date="2026-05-26">X</td><td class="day status-complete" data-date="2026-05-27">C</td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-2"><th class="task-col">Finishes - Hang Sheetrock Level 01</th><th class="contractor-col">Precision Drywall</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-trade-start" data-date="2026-05-27">TS</td><td class="day status-plan" data-date="2026-05-28">X</td><td class="day status-plan" data-date="2026-05-29">X</td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-plan today" data-date="2026-06-01">X</td><td class="day status-trade-complete" data-date="2026-06-02">TC</td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-3 has-comment" data-comment="Waiting for baseboards"><th class="task-col">Finishes - Install Level 02 Doors<span class="comment-dot" aria-label="Has comment"></span></th><th class="contractor-col">Barragan</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-delayed" data-date="2026-06-15">D</td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-trade-start" data-date="2026-06-26">TS</td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-4"><th class="task-col">Finishes - Instal Level 01 Baseboard</th><th class="contractor-col">Barragan</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-trade-start" data-date="2026-06-10">TS</td><td class="day status-plan" data-date="2026-06-11">X</td><td class="day status-plan" data-date="2026-06-12">X</td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-plan" data-date="2026-06-15">X</td><td class="day status-plan" data-date="2026-06-16">X</td><td class="day status-plan" data-date="2026-06-17">X</td><td class="day status-plan" data-date="2026-06-18">X</td><td class="day status-plan" data-date="2026-06-19">X</td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-plan" data-date="2026-06-22">X</td><td class="day status-plan" data-date="2026-06-23">X</td><td class="day status-trade-complete" data-date="2026-06-24">TC</td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-5"><th class="task-col">Electrical - Bat Cave Conduit</th><th class="contractor-col">Doyle</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-delayed" data-date="2026-05-26">D</td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-trade-start today" data-date="2026-06-01">TS</td><td class="day status-plan" data-date="2026-06-02">X</td><td class="day status-plan" data-date="2026-06-03">X</td><td class="day status-plan" data-date="2026-06-04">X</td><td class="day status-plan" data-date="2026-06-05">X</td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-plan" data-date="2026-06-08">X</td><td class="day status-trade-complete" data-date="2026-06-09">TC</td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-0"><th class="task-col">Electrical - AV Mud Rings</th><th class="contractor-col">Brite AV</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-trade-start" data-date="2026-06-03">TS</td><td class="day status-trade-complete" data-date="2026-06-04">TC</td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-1 has-comment" data-comment="Stairwall, Ski Lounge, Master, Fireplaces"><th class="task-col">Masonry - Stone  Wall Prep<span class="comment-dot" aria-label="Has comment"></span></th><th class="contractor-col">C&amp;E Stone</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-trade-start" data-date="2026-06-15">TS</td><td class="day status-plan" data-date="2026-06-16">X</td><td class="day status-plan" data-date="2026-06-17">X</td><td class="day status-plan" data-date="2026-06-18">X</td><td class="day status-plan" data-date="2026-06-19">X</td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-plan" data-date="2026-06-22">X</td><td class="day status-plan" data-date="2026-06-23">X</td><td class="day status-trade-complete" data-date="2026-06-24">TC</td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-2"><th class="task-col">Finishes - Dog Crate Install</th><th class="contractor-col">Principle Design</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-trade-start" data-date="2026-06-02">TS</td><td class="day status-plan" data-date="2026-06-03">X</td><td class="day status-trade-complete" data-date="2026-06-04">TC</td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-3"><th class="task-col">Tile - Shower Prep</th><th class="contractor-col">KJ Tile</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-trade-start" data-date="2026-06-15">TS</td><td class="day status-plan" data-date="2026-06-16">X</td><td class="day status-plan" data-date="2026-06-17">X</td><td class="day status-plan" data-date="2026-06-18">X</td><td class="day status-plan" data-date="2026-06-19">X</td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-plan" data-date="2026-06-22">X</td><td class="day status-plan" data-date="2026-06-23">X</td><td class="day status-plan" data-date="2026-06-24">X</td><td class="day status-plan" data-date="2026-06-25">X</td><td class="day status-plan" data-date="2026-06-26">X</td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="section-header"><th colspan="37">Exterior</th></tr><tr class="section-header"><th colspan="37">Fascia - ACM Panels <span class="muted">— AMI</span></th></tr><tr class="task pal-4"><th class="task-col">Masonry - Chimney Stone</th><th class="contractor-col">C&amp;E Stone</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-plan" data-date="2026-05-26">X</td><td class="day status-plan" data-date="2026-05-27">X</td><td class="day status-plan" data-date="2026-05-28">X</td><td class="day status-plan" data-date="2026-05-29">X</td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-plan today" data-date="2026-06-01">X</td><td class="day status-plan" data-date="2026-06-02">X</td><td class="day status-plan" data-date="2026-06-03">X</td><td class="day status-plan" data-date="2026-06-04">X</td><td class="day status-plan" data-date="2026-06-05">X</td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-plan" data-date="2026-06-08">X</td><td class="day status-plan" data-date="2026-06-09">X</td><td class="day status-plan" data-date="2026-06-10">X</td><td class="day status-plan" data-date="2026-06-11">X</td><td class="day status-plan" data-date="2026-06-12">X</td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-plan" data-date="2026-06-15">X</td><td class="day status-plan" data-date="2026-06-16">X</td><td class="day status-plan" data-date="2026-06-17">X</td><td class="day status-plan" data-date="2026-06-18">X</td><td class="day status-plan" data-date="2026-06-19">X</td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-plan" data-date="2026-06-22">X</td><td class="day status-plan" data-date="2026-06-23">X</td><td class="day status-plan" data-date="2026-06-24">X</td><td class="day status-plan" data-date="2026-06-25">X</td><td class="day status-plan" data-date="2026-06-26">X</td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-5"><th class="task-col">Exterior Soffit</th><th class="contractor-col">Eagle Rock</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-plan" data-date="2026-05-26">X</td><td class="day status-plan" data-date="2026-05-27">X</td><td class="day status-plan" data-date="2026-05-28">X</td><td class="day status-plan" data-date="2026-05-29">X</td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-plan today" data-date="2026-06-01">X</td><td class="day status-plan" data-date="2026-06-02">X</td><td class="day status-trade-complete" data-date="2026-06-03">TC</td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-0"><th class="task-col">Concrete - Exterior Deck</th><th class="contractor-col">GW Concrete</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-plan" data-date="2026-05-26">X</td><td class="day status-plan" data-date="2026-05-27">X</td><td class="day status-plan" data-date="2026-05-28">X</td><td class="day status-plan" data-date="2026-05-29">X</td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-plan today" data-date="2026-06-01">X</td><td class="day status-plan" data-date="2026-06-02">X</td><td class="day status-plan" data-date="2026-06-03">X</td><td class="day status-plan" data-date="2026-06-04">X</td><td class="day status-plan" data-date="2026-06-05">X</td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-plan" data-date="2026-06-08">X</td><td class="day status-plan" data-date="2026-06-09">X</td><td class="day status-plan" data-date="2026-06-10">X</td><td class="day status-plan" data-date="2026-06-11">X</td><td class="day status-plan" data-date="2026-06-12">X</td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-plan" data-date="2026-06-15">X</td><td class="day status-plan" data-date="2026-06-16">X</td><td class="day status-plan" data-date="2026-06-17">X</td><td class="day status-plan" data-date="2026-06-18">X</td><td class="day status-plan" data-date="2026-06-19">X</td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-plan" data-date="2026-06-22">X</td><td class="day status-plan" data-date="2026-06-23">X</td><td class="day status-plan" data-date="2026-06-24">X</td><td class="day status-plan" data-date="2026-06-25">X</td><td class="day status-plan" data-date="2026-06-26">X</td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-1"><th class="task-col">Excavation - Storm Drains</th><th class="contractor-col">MCC Exc</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-plan" data-date="2026-05-26">X</td><td class="day status-plan" data-date="2026-05-27">X</td><td class="day status-plan" data-date="2026-05-28">X</td><td class="day status-plan" data-date="2026-05-29">X</td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-plan today" data-date="2026-06-01">X</td><td class="day status-plan" data-date="2026-06-02">X</td><td class="day status-plan" data-date="2026-06-03">X</td><td class="day status-plan" data-date="2026-06-04">X</td><td class="day status-trade-complete" data-date="2026-06-05">TC</td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-blank" data-date="2026-06-08"></td><td class="day status-blank" data-date="2026-06-09"></td><td class="day status-blank" data-date="2026-06-10"></td><td class="day status-blank" data-date="2026-06-11"></td><td class="day status-blank" data-date="2026-06-12"></td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr><tr class="task pal-2"><th class="task-col">Excavation - Driveway Conduit</th><th class="contractor-col">MCC Exc</th><td class="day status-blank weekend" data-date="2026-05-24"></td><td class="day status-blank holiday" data-date="2026-05-25"></td><td class="day status-blank" data-date="2026-05-26"></td><td class="day status-blank" data-date="2026-05-27"></td><td class="day status-blank" data-date="2026-05-28"></td><td class="day status-blank" data-date="2026-05-29"></td><td class="day status-blank weekend" data-date="2026-05-30"></td><td class="day status-blank weekend" data-date="2026-05-31"></td><td class="day status-blank today" data-date="2026-06-01"></td><td class="day status-blank" data-date="2026-06-02"></td><td class="day status-blank" data-date="2026-06-03"></td><td class="day status-blank" data-date="2026-06-04"></td><td class="day status-blank" data-date="2026-06-05"></td><td class="day status-blank weekend" data-date="2026-06-06"></td><td class="day status-blank weekend" data-date="2026-06-07"></td><td class="day status-trade-start" data-date="2026-06-08">TS</td><td class="day status-plan" data-date="2026-06-09">X</td><td class="day status-plan" data-date="2026-06-10">X</td><td class="day status-plan" data-date="2026-06-11">X</td><td class="day status-trade-complete" data-date="2026-06-12">TC</td><td class="day status-blank weekend" data-date="2026-06-13"></td><td class="day status-blank weekend" data-date="2026-06-14"></td><td class="day status-blank" data-date="2026-06-15"></td><td class="day status-blank" data-date="2026-06-16"></td><td class="day status-blank" data-date="2026-06-17"></td><td class="day status-blank" data-date="2026-06-18"></td><td class="day status-blank" data-date="2026-06-19"></td><td class="day status-blank weekend" data-date="2026-06-20"></td><td class="day status-blank weekend" data-date="2026-06-21"></td><td class="day status-blank" data-date="2026-06-22"></td><td class="day status-blank" data-date="2026-06-23"></td><td class="day status-blank" data-date="2026-06-24"></td><td class="day status-blank" data-date="2026-06-25"></td><td class="day status-blank" data-date="2026-06-26"></td><td class="day status-blank weekend" data-date="2026-06-27"></td></tr></tbody>
+    </table>
+    <div class="today-marker" aria-hidden="true">
+      <span class="today-marker-flag">Today</span>
+    </div>
+  </div>
+  <div class="gantt-stack"><div class="stack-task"><div class="stack-title">Concrete - Polish Level 02/03 <span class="muted">— RAD Concrete</span></div><div class="stack-dates">May 26–May 29 (X), Jun 1–Jun 3 (X), Jun 4 (TC)</div></div><div class="stack-task"><div class="stack-title">Welding - Elevator Shims <span class="muted">— Arches</span></div><div class="stack-dates">May 26 (X), May 27 (C)</div></div><div class="stack-task"><div class="stack-title">Finishes - Hang Sheetrock Level 01 <span class="muted">— Precision Drywall</span></div><div class="stack-dates">May 27 (TS), May 28–May 29 (X), Jun 1 (X), Jun 2 (TC)</div></div><div class="stack-task"><div class="stack-title">Finishes - Install Level 02 Doors <span class="muted">— Barragan</span></div><div class="stack-dates">Jun 15 (D), Jun 26 (TS)</div><div class="stack-comment">Waiting for baseboards</div></div><div class="stack-task"><div class="stack-title">Finishes - Instal Level 01 Baseboard <span class="muted">— Barragan</span></div><div class="stack-dates">Jun 10 (TS), Jun 11–Jun 12 (X), Jun 15–Jun 19 (X), Jun 22–Jun 23 (X), Jun 24 (TC)</div></div><div class="stack-task"><div class="stack-title">Electrical - Bat Cave Conduit <span class="muted">— Doyle</span></div><div class="stack-dates">May 26 (D), Jun 1 (TS), Jun 2–Jun 5 (X), Jun 8 (X), Jun 9 (TC)</div></div><div class="stack-task"><div class="stack-title">Electrical - AV Mud Rings <span class="muted">— Brite AV</span></div><div class="stack-dates">Jun 3 (TS), Jun 4 (TC)</div></div><div class="stack-task"><div class="stack-title">Masonry - Stone  Wall Prep <span class="muted">— C&amp;E Stone</span></div><div class="stack-dates">Jun 15 (TS), Jun 16–Jun 19 (X), Jun 22–Jun 23 (X), Jun 24 (TC)</div><div class="stack-comment">Stairwall, Ski Lounge, Master, Fireplaces</div></div><div class="stack-task"><div class="stack-title">Finishes - Dog Crate Install <span class="muted">— Principle Design</span></div><div class="stack-dates">Jun 2 (TS), Jun 3 (X), Jun 4 (TC)</div></div><div class="stack-task"><div class="stack-title">Tile - Shower Prep <span class="muted">— KJ Tile</span></div><div class="stack-dates">Jun 15 (TS), Jun 16–Jun 19 (X), Jun 22–Jun 26 (X)</div></div><div class="stack-section">Exterior</div><div class="stack-section">Fascia - ACM Panels <span class="muted">— AMI</span></div><div class="stack-task"><div class="stack-title">Masonry - Chimney Stone <span class="muted">— C&amp;E Stone</span></div><div class="stack-dates">May 26–May 29 (X), Jun 1–Jun 5 (X), Jun 8–Jun 12 (X), Jun 15–Jun 19 (X), Jun 22–Jun 26 (X)</div></div><div class="stack-task"><div class="stack-title">Exterior Soffit <span class="muted">— Eagle Rock</span></div><div class="stack-dates">May 26–May 29 (X), Jun 1–Jun 2 (X), Jun 3 (TC)</div></div><div class="stack-task"><div class="stack-title">Concrete - Exterior Deck <span class="muted">— GW Concrete</span></div><div class="stack-dates">May 26–May 29 (X), Jun 1–Jun 5 (X), Jun 8–Jun 12 (X), Jun 15–Jun 19 (X), Jun 22–Jun 26 (X)</div></div><div class="stack-task"><div class="stack-title">Excavation - Storm Drains <span class="muted">— MCC Exc</span></div><div class="stack-dates">May 26–May 29 (X), Jun 1–Jun 4 (X), Jun 5 (TC)</div></div><div class="stack-task"><div class="stack-title">Excavation - Driveway Conduit <span class="muted">— MCC Exc</span></div><div class="stack-dates">Jun 8 (TS), Jun 9–Jun 11 (X), Jun 12 (TC)</div></div></div>
+</article>
+
+  </div>
+</section>
+
+<footer class="bottombar">
+  <div class="legend">
+    <span class="legend-group"><span class="chip status-plan">x/X</span> Planned</span>
+    <span class="legend-group"><span class="chip status-start">S</span> Start</span>
+    <span class="legend-group"><span class="chip status-complete">C</span> Complete</span>
+    <span class="legend-group"><span class="chip status-start-complete">S/C</span> Same-day S/C</span>
+    <span class="legend-group"><span class="chip status-trade-start">TS</span> Target start</span>
+    <span class="legend-group"><span class="chip status-trade-complete">TC</span> Target complete</span>
+    <span class="legend-group"><span class="chip status-delayed">D</span> Delayed</span>
+    <span class="legend-group"><span class="chip status-meeting">M</span> Meeting</span>
+    <span class="legend-group muted small">Weekend = cream · Today = cyan line · Holiday = striped</span>
+  </div>
+  <p class="muted small">Generated by build_dashboard.py · Sources: MCC 3 Week Schedule Amare Vita 5.2126.xlsx, MCC 3 Week Schedule Marcella 2 5.2126.xlsx, MCC 3 Week Schedule O Mary 5.2126.xlsx, MCC 3 Week Schedule Wheeler 5.2126.xlsx</p>
+</footer>
+
+<div id="comment-tooltip" class="comment-tooltip" role="tooltip" aria-hidden="true"></div>
+<script id="dashboard-data" type="application/json">{"projects": [{"name": "Amare Vita", "slug": "amare-vita", "first_date": "2026-05-24", "last_date": "2026-06-27"}, {"name": "Marcella 2", "slug": "marcella-2", "first_date": null, "last_date": null}, {"name": "O Mary", "slug": "o-mary", "first_date": "2026-05-24", "last_date": "2026-06-27"}, {"name": "Wheeler", "slug": "wheeler", "first_date": "2026-05-24", "last_date": "2026-06-27"}], "by_date": {"2026-05-24": {"amare-vita": {"is_holiday": false, "tasks": []}, "o-mary": {"is_holiday": false, "tasks": []}, "wheeler": {"is_holiday": false, "tasks": []}}, "2026-05-25": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Plumbing - Sub Rough", "trade": "Anderson", "status": "X", "kind": "plan"}, {"desc": "Concrete - Slab Prep", "trade": "IronHorse", "status": "D", "kind": "delayed"}]}, "o-mary": {"is_holiday": true, "tasks": []}, "wheeler": {"is_holiday": true, "tasks": []}}, "2026-05-26": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Inspection - Plumbing Sub Rough", "trade": "Holladay City", "status": "X", "kind": "plan"}, {"desc": "Backfill - Sub Rough Plumbing", "trade": "RedoubtX", "status": "X", "kind": "plan"}, {"desc": "Concrete - Slab Prep", "trade": "IronHorse", "status": "TS", "kind": "trade_start"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Excavation - Grade for Footings", "trade": "BTM", "status": "TS", "kind": "trade_start"}, {"desc": "Backfill", "trade": "BTM", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Concrete - Polish Level 02/03", "trade": "RAD Concrete", "status": "X", "kind": "plan"}, {"desc": "Welding - Elevator Shims", "trade": "Arches", "status": "X", "kind": "plan"}, {"desc": "Electrical - Bat Cave Conduit", "trade": "Doyle", "status": "D", "kind": "delayed"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Exterior Soffit", "trade": "Eagle Rock", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}, {"desc": "Excavation - Storm Drains", "trade": "MCC Exc", "status": "X", "kind": "plan"}]}}, "2026-05-27": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Vapor Barrier", "trade": "RMWP", "status": "X", "kind": "plan"}, {"desc": "Concrete - Slab Prep", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Excavation - Grade for Footings", "trade": "BTM", "status": "X", "kind": "plan"}, {"desc": "Waterproofing", "trade": "RMWP", "status": "X", "kind": "plan"}, {"desc": "Excavation - Footing Drains", "trade": "BTM", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Concrete - Polish Level 02/03", "trade": "RAD Concrete", "status": "X", "kind": "plan"}, {"desc": "Welding - Elevator Shims", "trade": "Arches", "status": "C", "kind": "complete"}, {"desc": "Finishes - Hang Sheetrock Level 01", "trade": "Precision Drywall", "status": "TS", "kind": "trade_start"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Exterior Soffit", "trade": "Eagle Rock", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}, {"desc": "Excavation - Storm Drains", "trade": "MCC Exc", "status": "X", "kind": "plan"}]}}, "2026-05-28": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Slab Prep", "trade": "IronHorse", "status": "X", "kind": "plan"}, {"desc": "Concrete - Footing Layout", "trade": "IronHorse", "status": "TS", "kind": "trade_start"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Excavation - Grade for Footings", "trade": "BTM", "status": "X", "kind": "plan"}, {"desc": "Excavation - Footing Drains", "trade": "BTM", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Concrete - Polish Level 02/03", "trade": "RAD Concrete", "status": "X", "kind": "plan"}, {"desc": "Finishes - Hang Sheetrock Level 01", "trade": "Precision Drywall", "status": "X", "kind": "plan"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Exterior Soffit", "trade": "Eagle Rock", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}, {"desc": "Excavation - Storm Drains", "trade": "MCC Exc", "status": "X", "kind": "plan"}]}}, "2026-05-29": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Slab Prep", "trade": "IronHorse", "status": "TC", "kind": "trade_complete"}, {"desc": "Concrete - Footing Layout", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Excavation - Grade for Footings", "trade": "BTM", "status": "X", "kind": "plan"}, {"desc": "Excavation - Footing Drains", "trade": "BTM", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Concrete - Polish Level 02/03", "trade": "RAD Concrete", "status": "X", "kind": "plan"}, {"desc": "Finishes - Hang Sheetrock Level 01", "trade": "Precision Drywall", "status": "X", "kind": "plan"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Exterior Soffit", "trade": "Eagle Rock", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}, {"desc": "Excavation - Storm Drains", "trade": "MCC Exc", "status": "X", "kind": "plan"}]}}, "2026-05-30": {"amare-vita": {"is_holiday": false, "tasks": []}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Excavation - Grade for Footings", "trade": "BTM", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": []}}, "2026-05-31": {"amare-vita": {"is_holiday": false, "tasks": []}, "o-mary": {"is_holiday": false, "tasks": []}, "wheeler": {"is_holiday": false, "tasks": []}}, "2026-06-01": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footing Layout", "trade": "IronHorse", "status": "TC", "kind": "trade_complete"}, {"desc": "Concrete - Footing Form", "trade": "IronHorse", "status": "TS", "kind": "trade_start"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footings", "trade": "Davis", "status": "TS", "kind": "trade_start"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Concrete - Polish Level 02/03", "trade": "RAD Concrete", "status": "X", "kind": "plan"}, {"desc": "Finishes - Hang Sheetrock Level 01", "trade": "Precision Drywall", "status": "X", "kind": "plan"}, {"desc": "Electrical - Bat Cave Conduit", "trade": "Doyle", "status": "TS", "kind": "trade_start"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Exterior Soffit", "trade": "Eagle Rock", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}, {"desc": "Excavation - Storm Drains", "trade": "MCC Exc", "status": "X", "kind": "plan"}]}}, "2026-06-02": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footing Form", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footings", "trade": "Davis", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Concrete - Polish Level 02/03", "trade": "RAD Concrete", "status": "X", "kind": "plan"}, {"desc": "Finishes - Hang Sheetrock Level 01", "trade": "Precision Drywall", "status": "TC", "kind": "trade_complete"}, {"desc": "Electrical - Bat Cave Conduit", "trade": "Doyle", "status": "X", "kind": "plan"}, {"desc": "Finishes - Dog Crate Install", "trade": "Principle Design", "status": "TS", "kind": "trade_start"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Exterior Soffit", "trade": "Eagle Rock", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}, {"desc": "Excavation - Storm Drains", "trade": "MCC Exc", "status": "X", "kind": "plan"}]}}, "2026-06-03": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footing Form", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footings", "trade": "Davis", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Concrete - Polish Level 02/03", "trade": "RAD Concrete", "status": "X", "kind": "plan"}, {"desc": "Electrical - Bat Cave Conduit", "trade": "Doyle", "status": "X", "kind": "plan"}, {"desc": "Electrical - AV Mud Rings", "trade": "Brite AV", "status": "TS", "kind": "trade_start"}, {"desc": "Finishes - Dog Crate Install", "trade": "Principle Design", "status": "X", "kind": "plan"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Exterior Soffit", "trade": "Eagle Rock", "status": "TC", "kind": "trade_complete"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}, {"desc": "Excavation - Storm Drains", "trade": "MCC Exc", "status": "X", "kind": "plan"}]}}, "2026-06-04": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footing Form", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footings", "trade": "Davis", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Concrete - Polish Level 02/03", "trade": "RAD Concrete", "status": "TC", "kind": "trade_complete"}, {"desc": "Electrical - Bat Cave Conduit", "trade": "Doyle", "status": "X", "kind": "plan"}, {"desc": "Electrical - AV Mud Rings", "trade": "Brite AV", "status": "TC", "kind": "trade_complete"}, {"desc": "Finishes - Dog Crate Install", "trade": "Principle Design", "status": "TC", "kind": "trade_complete"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}, {"desc": "Excavation - Storm Drains", "trade": "MCC Exc", "status": "X", "kind": "plan"}]}}, "2026-06-05": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footing Form", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footings", "trade": "Davis", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Electrical - Bat Cave Conduit", "trade": "Doyle", "status": "X", "kind": "plan"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}, {"desc": "Excavation - Storm Drains", "trade": "MCC Exc", "status": "TC", "kind": "trade_complete"}]}}, "2026-06-06": {"amare-vita": {"is_holiday": false, "tasks": []}, "o-mary": {"is_holiday": false, "tasks": []}, "wheeler": {"is_holiday": false, "tasks": []}}, "2026-06-07": {"amare-vita": {"is_holiday": false, "tasks": []}, "o-mary": {"is_holiday": false, "tasks": []}, "wheeler": {"is_holiday": false, "tasks": []}}, "2026-06-08": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footing Form", "trade": "IronHorse", "status": "X", "kind": "plan"}, {"desc": "Concrete - Slab Rebar", "trade": "IronHorse", "status": "TS", "kind": "trade_start"}, {"desc": "Concrete - Slab Concrete Pour", "trade": "IronHorse", "status": "TS", "kind": "trade_start"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Concrete - Walls", "trade": "Davis", "status": "TS", "kind": "trade_start"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Electrical - Bat Cave Conduit", "trade": "Doyle", "status": "X", "kind": "plan"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}, {"desc": "Excavation - Driveway Conduit", "trade": "MCC Exc", "status": "TS", "kind": "trade_start"}]}}, "2026-06-09": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footing Form", "trade": "IronHorse", "status": "X", "kind": "plan"}, {"desc": "Concrete - Slab Rebar", "trade": "IronHorse", "status": "X", "kind": "plan"}, {"desc": "Concrete - Slab Concrete Pour", "trade": "IronHorse", "status": "TC", "kind": "trade_complete"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Concrete - Walls", "trade": "Davis", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Electrical - Bat Cave Conduit", "trade": "Doyle", "status": "TC", "kind": "trade_complete"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}, {"desc": "Excavation - Driveway Conduit", "trade": "MCC Exc", "status": "X", "kind": "plan"}]}}, "2026-06-10": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footing Form", "trade": "IronHorse", "status": "X", "kind": "plan"}, {"desc": "Concrete - Slab Rebar", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Concrete - Walls", "trade": "Davis", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Finishes - Instal Level 01 Baseboard", "trade": "Barragan", "status": "TS", "kind": "trade_start"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}, {"desc": "Excavation - Driveway Conduit", "trade": "MCC Exc", "status": "X", "kind": "plan"}]}}, "2026-06-11": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footing Form", "trade": "IronHorse", "status": "X", "kind": "plan"}, {"desc": "Concrete - Slab Rebar", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Concrete - Walls", "trade": "Davis", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Finishes - Instal Level 01 Baseboard", "trade": "Barragan", "status": "X", "kind": "plan"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}, {"desc": "Excavation - Driveway Conduit", "trade": "MCC Exc", "status": "X", "kind": "plan"}]}}, "2026-06-12": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footing Form", "trade": "IronHorse", "status": "X", "kind": "plan"}, {"desc": "Concrete - Slab Rebar", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Concrete - Walls", "trade": "Davis", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Finishes - Instal Level 01 Baseboard", "trade": "Barragan", "status": "X", "kind": "plan"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}, {"desc": "Excavation - Driveway Conduit", "trade": "MCC Exc", "status": "TC", "kind": "trade_complete"}]}}, "2026-06-13": {"amare-vita": {"is_holiday": false, "tasks": []}, "o-mary": {"is_holiday": false, "tasks": []}, "wheeler": {"is_holiday": false, "tasks": []}}, "2026-06-14": {"amare-vita": {"is_holiday": false, "tasks": []}, "o-mary": {"is_holiday": false, "tasks": []}, "wheeler": {"is_holiday": false, "tasks": []}}, "2026-06-15": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footing Form", "trade": "IronHorse", "status": "X", "kind": "plan"}, {"desc": "Concrete - Slab Rebar", "trade": "IronHorse", "status": "X", "kind": "plan"}, {"desc": "Concrete - Slab Concrete Pour", "trade": "IronHorse", "status": "TS", "kind": "trade_start"}, {"desc": "Concrete - Foundation Rebar", "trade": "IronHorse", "status": "TS", "kind": "trade_start"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Backfill", "trade": "BTM", "status": "X", "kind": "plan"}, {"desc": "Concrete - Walls", "trade": "Davis", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Finishes - Install Level 02 Doors", "trade": "Barragan", "status": "D", "kind": "delayed"}, {"desc": "Finishes - Instal Level 01 Baseboard", "trade": "Barragan", "status": "X", "kind": "plan"}, {"desc": "Masonry - Stone  Wall Prep", "trade": "C&E Stone", "status": "TS", "kind": "trade_start"}, {"desc": "Tile - Shower Prep", "trade": "KJ Tile", "status": "TS", "kind": "trade_start"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}]}}, "2026-06-16": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footing Form", "trade": "IronHorse", "status": "X", "kind": "plan"}, {"desc": "Concrete - Slab Rebar", "trade": "IronHorse", "status": "X", "kind": "plan"}, {"desc": "Concrete - Slab Concrete Pour", "trade": "IronHorse", "status": "TC", "kind": "trade_complete"}, {"desc": "Concrete - Foudnation Prep", "trade": "IronHorse", "status": "TS", "kind": "trade_start"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Backfill", "trade": "BTM", "status": "X", "kind": "plan"}, {"desc": "Concrete - Walls", "trade": "Davis", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Finishes - Instal Level 01 Baseboard", "trade": "Barragan", "status": "X", "kind": "plan"}, {"desc": "Masonry - Stone  Wall Prep", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Tile - Shower Prep", "trade": "KJ Tile", "status": "X", "kind": "plan"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}]}}, "2026-06-17": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Footing Form", "trade": "IronHorse", "status": "TC", "kind": "trade_complete"}, {"desc": "Concrete - Slab Rebar", "trade": "IronHorse", "status": "TC", "kind": "trade_complete"}, {"desc": "Concrete - Foudnation Prep", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Backfill", "trade": "BTM", "status": "X", "kind": "plan"}, {"desc": "Concrete - Walls", "trade": "Davis", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Finishes - Instal Level 01 Baseboard", "trade": "Barragan", "status": "X", "kind": "plan"}, {"desc": "Masonry - Stone  Wall Prep", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Tile - Shower Prep", "trade": "KJ Tile", "status": "X", "kind": "plan"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}]}}, "2026-06-18": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Foudnation Prep", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Backfill", "trade": "BTM", "status": "X", "kind": "plan"}, {"desc": "Concrete - Walls", "trade": "Davis", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Finishes - Instal Level 01 Baseboard", "trade": "Barragan", "status": "X", "kind": "plan"}, {"desc": "Masonry - Stone  Wall Prep", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Tile - Shower Prep", "trade": "KJ Tile", "status": "X", "kind": "plan"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}]}}, "2026-06-19": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Foudnation Prep", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Backfill", "trade": "BTM", "status": "X", "kind": "plan"}, {"desc": "Concrete - Walls", "trade": "Davis", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Finishes - Instal Level 01 Baseboard", "trade": "Barragan", "status": "X", "kind": "plan"}, {"desc": "Masonry - Stone  Wall Prep", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Tile - Shower Prep", "trade": "KJ Tile", "status": "X", "kind": "plan"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}]}}, "2026-06-20": {"amare-vita": {"is_holiday": false, "tasks": []}, "o-mary": {"is_holiday": false, "tasks": []}, "wheeler": {"is_holiday": false, "tasks": []}}, "2026-06-21": {"amare-vita": {"is_holiday": false, "tasks": []}, "o-mary": {"is_holiday": false, "tasks": []}, "wheeler": {"is_holiday": false, "tasks": []}}, "2026-06-22": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Slab Concrete Pour", "trade": "IronHorse", "status": "TS", "kind": "trade_start"}, {"desc": "Concrete - Foudnation Prep", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Concrete - Walls", "trade": "Davis", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Finishes - Instal Level 01 Baseboard", "trade": "Barragan", "status": "X", "kind": "plan"}, {"desc": "Masonry - Stone  Wall Prep", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Tile - Shower Prep", "trade": "KJ Tile", "status": "X", "kind": "plan"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}]}}, "2026-06-23": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Slab Concrete Pour", "trade": "IronHorse", "status": "TC", "kind": "trade_complete"}, {"desc": "Concrete - Foudnation Prep", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": [{"desc": "Concrete - Walls", "trade": "Davis", "status": "X", "kind": "plan"}]}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Finishes - Instal Level 01 Baseboard", "trade": "Barragan", "status": "X", "kind": "plan"}, {"desc": "Masonry - Stone  Wall Prep", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Tile - Shower Prep", "trade": "KJ Tile", "status": "X", "kind": "plan"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}]}}, "2026-06-24": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Foudnation Prep", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": []}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Finishes - Instal Level 01 Baseboard", "trade": "Barragan", "status": "TC", "kind": "trade_complete"}, {"desc": "Masonry - Stone  Wall Prep", "trade": "C&E Stone", "status": "TC", "kind": "trade_complete"}, {"desc": "Tile - Shower Prep", "trade": "KJ Tile", "status": "X", "kind": "plan"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}]}}, "2026-06-25": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Foudnation Prep", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": []}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Tile - Shower Prep", "trade": "KJ Tile", "status": "X", "kind": "plan"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}]}}, "2026-06-26": {"amare-vita": {"is_holiday": false, "tasks": [{"desc": "Concrete - Foudnation Prep", "trade": "IronHorse", "status": "X", "kind": "plan"}]}, "o-mary": {"is_holiday": false, "tasks": []}, "wheeler": {"is_holiday": false, "tasks": [{"desc": "Finishes - Install Level 02 Doors", "trade": "Barragan", "status": "TS", "kind": "trade_start"}, {"desc": "Tile - Shower Prep", "trade": "KJ Tile", "status": "X", "kind": "plan"}, {"desc": "Masonry - Chimney Stone", "trade": "C&E Stone", "status": "X", "kind": "plan"}, {"desc": "Concrete - Exterior Deck", "trade": "GW Concrete", "status": "X", "kind": "plan"}]}}, "2026-06-27": {"amare-vita": {"is_holiday": false, "tasks": []}, "o-mary": {"is_holiday": false, "tasks": []}, "wheeler": {"is_holiday": false, "tasks": []}}}}</script>
+<script>
+// 1. Tabs
+document.querySelectorAll('.tab-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var target = btn.dataset.tab;
+    document.querySelectorAll('.tab-btn').forEach(function(b){ b.classList.toggle('active', b === btn); });
+    document.querySelectorAll('.tab-panel').forEach(function(p){ p.classList.toggle('active', p.id === target); });
+  });
+});
+
+// 2. Anchor smooth-scroll. Delegated so anchors inside recomputed sections keep
+// working; also auto-expands a collapsed section you navigate into.
+document.addEventListener('click', function(e){
+  var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+  if (!a) return;
+  var id = a.getAttribute('href').slice(1);
+  var tgt = document.getElementById(id);
+  if (!tgt) return;
+  e.preventDefault();
+  if (window.__expandForAnchor) window.__expandForAnchor(tgt);
+  var top = tgt.getBoundingClientRect().top + window.scrollY - 12;
+  window.scrollTo({ top: top, behavior: 'smooth' });
+});
+
+// 2b. Collapsible sections (all open by default except Trade utilization).
+(function(){
+  var DEFAULT_COLLAPSED = { trades: true };
+  function key(id){ return 'mccDashCollapse:' + id; }
+  function setCollapsed(sec, collapsed, persist){
+    sec.classList.toggle('collapsed', collapsed);
+    var btn = sec.querySelector('.section-toggle');
+    if (btn) btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+    if (persist){ try { localStorage.setItem(key(sec.getAttribute('data-section')), collapsed ? '1' : '0'); } catch(e){} }
+    if (!collapsed){ try { positionTodayMarkers(); } catch(e){} }
+  }
+  document.querySelectorAll('.collapsible').forEach(function(sec){
+    var id = sec.getAttribute('data-section');
+    var stored = null;
+    try { stored = localStorage.getItem(key(id)); } catch(e){}
+    var collapsed = (stored === null) ? !!DEFAULT_COLLAPSED[id] : (stored === '1');
+    setCollapsed(sec, collapsed, false);
+  });
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('.section-toggle') : null;
+    if (!btn) return;
+    var sec = btn.closest('.collapsible');
+    if (!sec) return;
+    setCollapsed(sec, !sec.classList.contains('collapsed'), true);
+  });
+  window.__expandForAnchor = function(tgt){
+    var sec = tgt.closest ? tgt.closest('.collapsible') : null;
+    if (sec && sec.classList.contains('collapsed')) setCollapsed(sec, false, true);
+  };
+})();
+
+// 3. Theme toggle (light <-> dark) with prefers-color-scheme fallback
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  var root = document.documentElement;
+  if (!btn) return;
+  function apply(t){
+    root.setAttribute('data-theme', t);
+    btn.dataset.theme = t;
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('mccDashTheme'); } catch(e){}
+  if (!saved) {
+    saved = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  }
+  apply(saved);
+  btn.addEventListener('click', function(){
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+    try { localStorage.setItem('mccDashTheme', next); } catch(e){}
+    positionTodayMarkers();
+  });
+})();
+
+// 4. View toggle: cells <-> bars, persisted in localStorage
+(function(){
+  var btn = document.getElementById('view-toggle');
+  var lbl = document.getElementById('view-toggle-label');
+  if (!btn || !lbl) return;
+  function apply(mode){
+    document.body.classList.toggle('view-bars', mode === 'bars');
+    lbl.textContent = (mode === 'bars') ? 'Bars' : 'Cells';
+  }
+  var saved = 'cells';
+  try { saved = localStorage.getItem('mccDashView') || 'cells'; } catch(e){}
+  apply(saved);
+  btn.addEventListener('click', function(){
+    var next = document.body.classList.contains('view-bars') ? 'cells' : 'bars';
+    apply(next);
+    try { localStorage.setItem('mccDashView', next); } catch(e){}
+    decorateBars();
+    positionTodayMarkers();
+  });
+})();
+
+// 5. Bar-run rounding: mark first/last cell of each contiguous active run
+function decorateBars(){
+  document.querySelectorAll('.gantt tr.task').forEach(function(row){
+    var cells = Array.prototype.slice.call(row.querySelectorAll('td.day'));
+    cells.forEach(function(c, i){
+      c.classList.remove('bar-start', 'bar-end');
+    });
+    cells.forEach(function(c, i){
+      var filled = !c.classList.contains('status-blank') && !c.classList.contains('status-annotation');
+      var prev = cells[i - 1];
+      var next = cells[i + 1];
+      var prevFilled = prev && !prev.classList.contains('status-blank') && !prev.classList.contains('status-annotation');
+      var nextFilled = next && !next.classList.contains('status-blank') && !next.classList.contains('status-annotation');
+      if (filled && !prevFilled) c.classList.add('bar-start');
+      if (filled && !nextFilled) c.classList.add('bar-end');
+    });
+  });
+}
+
+// 6. Today vertical line: position the overlay over the today column
+function positionTodayMarkers(){
+  document.querySelectorAll('.gantt-scroll').forEach(function(scroll){
+    var today = scroll.querySelector('.gantt th.day.today, .gantt td.day.today');
+    var marker = scroll.querySelector('.today-marker');
+    if (!marker) return;
+    if (!today) { marker.style.display = 'none'; return; }
+    var table = scroll.querySelector('.gantt');
+    if (!table) return;
+    marker.style.display = 'block';
+    var tableRect = table.getBoundingClientRect();
+    var cellRect = today.getBoundingClientRect();
+    marker.style.left = (cellRect.left - tableRect.left + cellRect.width / 2 - 1) + 'px';
+    marker.style.height = table.offsetHeight + 'px';
+  });
+}
+
+// 7. Auto-scroll each Gantt so today is visible (~3 cols from left edge)
+function scrollToTodayInGantts(){
+  document.querySelectorAll('.gantt-scroll').forEach(function(scroll){
+    var today = scroll.querySelector('.gantt th.day.today');
+    if (!today) return;
+    var table = scroll.querySelector('.gantt');
+    var tableRect = table.getBoundingClientRect();
+    var cellRect = today.getBoundingClientRect();
+    var stickyOffset = 360;
+    scroll.scrollLeft = (cellRect.left - tableRect.left) - stickyOffset - 90;
+  });
+}
+
+// Live "today" — recompute on every page load from the browser's local date so
+// the Today panel + Gantt today-column reflect the actual current day, not the
+// day the dashboard was generated. (Refresh the page on Tue/Wed/etc and it updates.)
+function getLocalTodayIso(){
+  var d = new Date();
+  var p = function(n){ return (n<10?'0':'') + n; };
+  return d.getFullYear() + '-' + p(d.getMonth()+1) + '-' + p(d.getDate());
+}
+function getLocalTodayLabel(){
+  var d = new Date();
+  var months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  return months[d.getMonth()] + ' ' + d.getDate() + ', ' + d.getFullYear();
+}
+function rebuildTodayPanel(){
+  var dataEl = document.getElementById('dashboard-data');
+  if (!dataEl) return;
+  var data; try { data = JSON.parse(dataEl.textContent); } catch(e){ return; }
+  var todayIso = getLocalTodayIso();
+  var dayData = (data.by_date && data.by_date[todayIso]) || {};
+  var panel = document.getElementById('today');
+  if (!panel) return;
+  while (panel.firstChild) panel.removeChild(panel.firstChild);
+  var grid = document.createElement('div');
+  grid.className = 'today-grid';
+  data.projects.forEach(function(p){
+    var card = document.createElement('div');
+    card.className = 'today-card';
+    var h3 = document.createElement('h3');
+    var a = document.createElement('a');
+    a.href = '#project-' + p.slug;
+    a.textContent = p.name;
+    h3.appendChild(a);
+    card.appendChild(h3);
+    var projDay = dayData[p.slug];
+    if (projDay && projDay.is_holiday) {
+      var ban = document.createElement('p');
+      ban.className = 'holiday-banner';
+      ban.textContent = 'Holiday — no scheduled work.';
+      card.appendChild(ban);
+    } else if (!p.first_date || todayIso < p.first_date || todayIso > p.last_date) {
+      var em = document.createElement('p');
+      em.className = 'empty';
+      em.textContent = "Today is outside this project's schedule window.";
+      card.appendChild(em);
+    } else if (!projDay || !projDay.tasks || projDay.tasks.length === 0) {
+      var em = document.createElement('p');
+      em.className = 'empty';
+      em.textContent = 'No scheduled work today.';
+      card.appendChild(em);
+    } else {
+      var ul = document.createElement('ul');
+      ul.className = 'today-list';
+      projDay.tasks.forEach(function(t){
+        var li = document.createElement('li');
+        var chip = document.createElement('span');
+        chip.className = 'chip status-' + String(t.kind || '').replace(/_/g, '-');
+        chip.textContent = t.status;
+        li.appendChild(chip);
+        li.appendChild(document.createTextNode(' ' + t.desc));
+        if (t.trade) {
+          var sp = document.createElement('span');
+          sp.className = 'muted';
+          sp.textContent = ' — ' + t.trade;
+          li.appendChild(sp);
+        }
+        ul.appendChild(li);
+      });
+      card.appendChild(ul);
+    }
+    grid.appendChild(card);
+  });
+  panel.appendChild(grid);
+}
+// ---- Date helpers + shared data access for the live (recomputed) sections ----
+var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+var WD_SHORT = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+var WD_LETTER = ['S','M','T','W','T','F','S'];
+var _dashData = null;
+function getDashData(){
+  if (_dashData) return _dashData;
+  var el = document.getElementById('dashboard-data');
+  if (!el) return null;
+  try { _dashData = JSON.parse(el.textContent); } catch(e){ _dashData = null; }
+  return _dashData;
+}
+function pad2(n){ return (n<10?'0':'') + n; }
+function parseIso(iso){ var a = iso.split('-'); return new Date(+a[0], +a[1]-1, +a[2]); }
+function isoOf(d){ return d.getFullYear()+'-'+pad2(d.getMonth()+1)+'-'+pad2(d.getDate()); }
+function addDaysIso(iso, n){ var d = parseIso(iso); d.setDate(d.getDate()+n); return isoOf(d); }
+function mondayOfIso(iso){ var d = parseIso(iso); var wd = d.getDay(); var off = (wd===0) ? -6 : (1-wd); d.setDate(d.getDate()+off); return isoOf(d); }
+function fmtShortIso(iso){ var d = parseIso(iso); return MONTHS[d.getMonth()] + ' ' + d.getDate(); }
+function weekdayShortIso(iso){ return WD_SHORT[parseIso(iso).getDay()]; }
+function isWeekendIso(iso){ var wd = parseIso(iso).getDay(); return wd===0 || wd===6; }
+function kindClass(kind){ return 'status-' + String(kind||'blank').replace(/_/g, '-'); }
+function slugNameMap(data){ var m = {}; data.projects.forEach(function(p){ m[p.slug] = p.name; }); return m; }
+function isStartKind(k){ return k==='start' || k==='start_complete' || k==='trade_start'; }
+function isCompleteKind(k){ return k==='complete' || k==='start_complete' || k==='trade_complete'; }
+function esc(s){ var d = document.createElement('div'); d.textContent = (s==null?'':s); return d.innerHTML; }
+
+// ---- This week grid ----
+function rebuildWeekPanel(todayIso){
+  var data = getDashData(); if (!data) return;
+  var panel = document.getElementById('this-week'); if (!panel) return;
+  var monday = mondayOfIso(todayIso);
+  var names = slugNameMap(data);
+  var weekDays = [];
+  for (var i=0;i<7;i++){ var iso = addDaysIso(monday, i); weekDays.push({iso: iso, letter: WD_LETTER[parseIso(iso).getDay()], label: fmtShortIso(iso), weekend: isWeekendIso(iso), today: iso===todayIso}); }
+  // Pivot tasks active any day this week.
+  var rowMap = {};
+  weekDays.forEach(function(wd, idx){
+    var day = data.by_date[wd.iso]; if (!day) return;
+    Object.keys(day).forEach(function(slug){
+      (day[slug].tasks||[]).forEach(function(t){
+        var key = slug + '||' + t.desc + '||' + (t.trade||'');
+        if (!rowMap[key]) rowMap[key] = {project: names[slug]||slug, slug: slug, task: t.desc, trade: t.trade||'', cells: [null,null,null,null,null,null,null]};
+        rowMap[key].cells[idx] = {code: t.status, kind: t.kind};
+      });
+    });
+  });
+  var rows = Object.keys(rowMap).map(function(k){ return rowMap[k]; });
+  rows.sort(function(a,b){ return (a.project.toLowerCase()+a.task.toLowerCase()).localeCompare(b.project.toLowerCase()+b.task.toLowerCase()); });
+  var head = '<th>Project</th><th>Task</th><th>Trade</th>';
+  weekDays.forEach(function(wd){
+    var cls = 'day' + (wd.weekend?' weekend':'') + (wd.today?' today':'');
+    head += '<th class="'+cls+'">'+esc(wd.letter)+'<br><span class="day-num">'+esc(wd.label)+'</span></th>';
+  });
+  var body = '';
+  if (!rows.length){ body = '<tr><td colspan="10" class="empty">No tasks scheduled this week across the parsed projects.</td></tr>'; }
+  rows.forEach(function(r){
+    var tr = '<td><a href="#project-'+esc(r.slug)+'">'+esc(r.project)+'</a></td><td>'+esc(r.task)+'</td><td class="muted">'+esc(r.trade)+'</td>';
+    r.cells.forEach(function(c, idx){
+      var wd = weekDays[idx];
+      var kind = c ? c.kind : 'blank';
+      var cls = 'day ' + kindClass(kind) + (wd.weekend?' weekend':'') + (wd.today?' today':'');
+      tr += '<td class="'+cls+'">'+ (c ? esc(c.code) : '') +'</td>';
+    });
+    body += '<tr>'+tr+'</tr>';
+  });
+  panel.innerHTML = '<div class="table-scroll"><table class="weekgrid"><thead><tr>'+head+'</tr></thead><tbody>'+body+'</tbody></table></div>';
+  var rng = document.getElementById('this-week-range');
+  if (rng) rng.textContent = fmtShortIso(monday) + ' – ' + fmtShortIso(addDaysIso(monday,6));
+}
+
+// ---- Upcoming (next 7 days) ----
+function collectMilestones(data, todayIso){
+  var names = slugNameMap(data);
+  var starts = [], comps = [];
+  for (var i=0;i<7;i++){
+    var iso = addDaysIso(todayIso, i);
+    var day = data.by_date[iso]; if (!day) continue;
+    Object.keys(day).forEach(function(slug){
+      (day[slug].tasks||[]).forEach(function(t){
+        var entry = {date: iso, weekday: weekdayShortIso(iso), label: fmtShortIso(iso), project: names[slug]||slug, slug: slug, task: t.desc, trade: t.trade||'', status: t.status, kind: t.kind};
+        if (isStartKind(t.kind)) starts.push(entry);
+        if (isCompleteKind(t.kind)) comps.push(entry);
+      });
+    });
+  }
+  var bySort = function(a,b){ return (a.date+a.project.toLowerCase()).localeCompare(b.date+b.project.toLowerCase()); };
+  starts.sort(bySort); comps.sort(bySort);
+  return {starts: starts, comps: comps};
+}
+function rebuildUpcoming(todayIso){
+  var data = getDashData(); if (!data) return;
+  var sec = document.getElementById('upcoming'); if (!sec) return;
+  var m = collectMilestones(data, todayIso);
+  function tbl(title, rows, emptyMsg){
+    if (!rows.length) return '<div class="upcoming-col"><h3>'+esc(title)+'</h3><p class="empty">'+esc(emptyMsg)+'</p></div>';
+    var body = rows.map(function(r){
+      return '<tr><td class="nowrap">'+esc(r.weekday+' '+r.label)+'</td><td><a href="#project-'+esc(r.slug)+'">'+esc(r.project)+'</a></td><td>'+esc(r.task)+'</td><td class="muted">'+esc(r.trade)+'</td><td><span class="chip '+kindClass(r.kind)+'">'+esc(r.status)+'</span></td></tr>';
+    }).join('');
+    return '<div class="upcoming-col"><h3>'+esc(title)+' ('+rows.length+')</h3><table class="upcoming-table"><thead><tr><th>Date</th><th>Project</th><th>Task</th><th>Trade</th><th>Code</th></tr></thead><tbody>'+body+'</tbody></table></div>';
+  }
+  // Keep the section's <h2> + meta, replace only the grid.
+  var grid = sec.querySelector('.upcoming-grid');
+  var html = '<div class="upcoming-grid">' + tbl('Starts (next 7 days)', m.starts, 'No starts in the next 7 days.') + tbl('Completions (next 7 days)', m.comps, 'No completions in the next 7 days.') + '</div>';
+  if (grid) grid.outerHTML = html;
+}
+
+// ---- Trade utilization ----
+function buildTradeIndex(data){
+  var names = slugNameMap(data);
+  var trades = {};
+  Object.keys(data.by_date).forEach(function(iso){
+    var day = data.by_date[iso];
+    Object.keys(day).forEach(function(slug){
+      (day[slug].tasks||[]).forEach(function(t){
+        var raw = (t.trade||'').trim(); if (!raw) return;
+        var key = raw.toLowerCase().replace(/\s+/g,' ');
+        if (!trades[key]) trades[key] = {display: raw, projects: {}};
+        if (!trades[key].projects[slug]) trades[key].projects[slug] = {name: names[slug]||slug, slug: slug, dates: {}};
+        trades[key].projects[slug].dates[iso] = true;
+      });
+    });
+  });
+  return trades;
+}
+function rebuildTrades(todayIso){
+  var data = getDashData(); if (!data) return;
+  var sec = document.getElementById('trades'); if (!sec) return;
+  var monday = mondayOfIso(todayIso);
+  var weekSet = {}; for (var i=0;i<7;i++) weekSet[addDaysIso(monday,i)] = true;
+  var trades = buildTradeIndex(data);
+  var keys = Object.keys(trades).sort();
+  var active = [], idle = [];
+  keys.forEach(function(key){
+    var info = trades[key];
+    var allDates = {};
+    Object.keys(info.projects).forEach(function(slug){ Object.keys(info.projects[slug].dates).forEach(function(d){ allDates[d]=true; }); });
+    var inWeekDates = Object.keys(allDates).filter(function(d){ return weekSet[d]; });
+    // conflicts: dates where this trade is at >=2 projects
+    var dateProj = {};
+    Object.keys(info.projects).forEach(function(slug){ Object.keys(info.projects[slug].dates).forEach(function(d){ (dateProj[d] = dateProj[d] || {})[slug] = true; }); });
+    var conflictLabels = Object.keys(dateProj).filter(function(d){ return Object.keys(dateProj[d]).length >= 2; }).sort().map(fmtShortIso);
+    var projRows = Object.keys(info.projects).map(function(slug){
+      var ds = Object.keys(info.projects[slug].dates).sort();
+      var inWk = ds.filter(function(d){ return weekSet[d]; }).length;
+      return {name: info.projects[slug].name, slug: slug, day_count: ds.length, in_week: inWk, first: ds.length?fmtShortIso(ds[0]):'', last: ds.length?fmtShortIso(ds[ds.length-1]):''};
+    }).sort(function(a,b){ return a.name.toLowerCase().localeCompare(b.name.toLowerCase()); });
+    var rec = {display: info.display, total: Object.keys(allDates).length, inWeek: inWeekDates.length, projects: projRows, conflicts: conflictLabels, activeThisWeek: inWeekDates.length>0};
+    (rec.activeThisWeek ? active : idle).push(rec);
+  });
+  function card(c){
+    var conflict = c.conflicts.length ? ' <span class="badge badge-warn" title="Same contractor at multiple projects on the same day">⚠ overlapping '+esc(c.conflicts.join(', '))+'</span>' : '';
+    var rows = c.projects.map(function(p){ return '<tr><td><a href="#project-'+esc(p.slug)+'">'+esc(p.name)+'</a></td><td class="num">'+p.day_count+'</td><td class="num">'+p.in_week+'</td><td class="muted">'+esc(p.first+' – '+p.last)+'</td></tr>'; }).join('');
+    return '<div class="contractor'+(c.conflicts.length?' has-conflict':'')+'"><h4>'+esc(c.display)+conflict+' <span class="muted small">('+c.total+' day'+(c.total===1?'':'s')+' in the 3–5 week look-ahead, '+c.inWeek+' of them this week)</span></h4><table class="contractor-table"><thead><tr><th>Project</th><th class="num">Days in look-ahead</th><th class="num">Days this week (Mon–Sun)</th><th>Range</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+  }
+  var activeHtml = active.length ? active.map(card).join('') : '<p class="empty">No contractors active this week.</p>';
+  var idleHtml = idle.length ? '<details class="idle"><summary>Idle this week ('+idle.length+' contractor'+(idle.length===1?'':'s')+')</summary>'+idle.map(card).join('')+'</details>' : '';
+  var body = document.getElementById('trades-body');
+  if (body) body.innerHTML = activeHtml + idleHtml;
+}
+
+// ---- KPI tiles ----
+function recomputeKpis(todayIso){
+  var data = getDashData(); if (!data) return;
+  var monday = mondayOfIso(todayIso);
+  var weekSet = {}; for (var i=0;i<7;i++) weekSet[addDaysIso(monday,i)] = true;
+  // Today active count
+  var todayCount = 0;
+  var td = data.by_date[todayIso];
+  if (td) Object.keys(td).forEach(function(slug){ if (td[slug].tasks) todayCount += td[slug].tasks.length; });
+  // Starts / completions next 7 days
+  var m = collectMilestones(data, todayIso);
+  // Trades engaged this week (distinct normalized trade with activity Mon-Sun)
+  var engaged = {};
+  Object.keys(weekSet).forEach(function(iso){
+    var day = data.by_date[iso]; if (!day) return;
+    Object.keys(day).forEach(function(slug){ (day[slug].tasks||[]).forEach(function(t){ var raw=(t.trade||'').trim(); if (raw) engaged[raw.toLowerCase().replace(/\s+/g,' ')] = true; }); });
+  });
+  // Conflicts across whole schedule: (trade,date) at >=2 projects
+  var trades = buildTradeIndex(data);
+  var conflictCount = 0;
+  Object.keys(trades).forEach(function(key){
+    var dateProj = {};
+    var prj = trades[key].projects;
+    Object.keys(prj).forEach(function(slug){ Object.keys(prj[slug].dates).forEach(function(d){ (dateProj[d]=dateProj[d]||{})[slug]=true; }); });
+    Object.keys(dateProj).forEach(function(d){ if (Object.keys(dateProj[d]).length>=2) conflictCount++; });
+  });
+  var set = function(id, v){ var el = document.getElementById(id); if (el) el.textContent = v; };
+  set('kpi-today', todayCount);
+  set('kpi-starts', m.starts.length);
+  set('kpi-completions', m.comps.length);
+  set('kpi-trades', Object.keys(engaged).length);
+  set('kpi-conflicts', conflictCount);
+  var ct = document.getElementById('kpi-conflicts-tile');
+  if (ct) ct.classList.toggle('kpi-tile--alert', conflictCount > 0);
+}
+
+function refreshGanttTodayColumn(){
+  var todayIso = getLocalTodayIso();
+  document.querySelectorAll('.gantt .day.today').forEach(function(el){
+    el.classList.remove('today');
+  });
+  document.querySelectorAll('.gantt [data-date="' + todayIso + '"]').forEach(function(el){
+    el.classList.add('today');
+  });
+}
+function updateTodayLabel(){
+  var lbl = document.getElementById('today-tab-date');
+  if (lbl) lbl.textContent = getLocalTodayLabel();
+}
+
+var lastRenderedToday = null;
+function refreshTodayViews(force){
+  var todayIso = getLocalTodayIso();
+  if (!force && todayIso === lastRenderedToday) return;
+  lastRenderedToday = todayIso;
+  updateTodayLabel();
+  rebuildTodayPanel();
+  rebuildWeekPanel(todayIso);
+  rebuildUpcoming(todayIso);
+  rebuildTrades(todayIso);
+  recomputeKpis(todayIso);
+  refreshGanttTodayColumn();
+  positionTodayMarkers();
+}
+window.addEventListener('load', function(){
+  refreshTodayViews(true);
+  decorateBars();
+  scrollToTodayInGantts();
+  positionTodayMarkers();
+});
+// Keep "today" correct even if the tab is left open for days — recompute when
+// the viewer comes back to the tab/window (no refresh needed).
+document.addEventListener('visibilitychange', function(){
+  if (!document.hidden) refreshTodayViews(false);
+});
+window.addEventListener('focus', function(){ refreshTodayViews(false); });
+window.addEventListener('resize', positionTodayMarkers);
+
+// 8. Comment tooltip — one global element, positioned by JS so it escapes overflow clipping
+(function(){
+  var tip = document.getElementById('comment-tooltip');
+  if (!tip) return;
+  var hideTimer = null;
+
+  function place(row){
+    var rect = row.getBoundingClientRect();
+    var tipW = tip.offsetWidth || 320;
+    var tipH = tip.offsetHeight || 80;
+    var left = rect.left + 24;
+    if (left + tipW > window.innerWidth - 8) left = Math.max(8, window.innerWidth - tipW - 8);
+    var top = rect.bottom + 6;
+    if (top + tipH > window.innerHeight - 8) top = Math.max(8, rect.top - tipH - 6);
+    tip.style.left = left + 'px';
+    tip.style.top = top + 'px';
+  }
+
+  function show(row){
+    var text = row.getAttribute('data-comment');
+    if (!text) return;
+    if (hideTimer) { clearTimeout(hideTimer); hideTimer = null; }
+    tip.textContent = text;
+    tip.classList.add('visible');
+    tip.setAttribute('aria-hidden', 'false');
+    place(row);
+  }
+
+  function hide(){
+    hideTimer = setTimeout(function(){
+      tip.classList.remove('visible');
+      tip.setAttribute('aria-hidden', 'true');
+    }, 80);
+  }
+
+  document.querySelectorAll('tr.task.has-comment').forEach(function(row){
+    row.addEventListener('mouseenter', function(){ show(row); });
+    row.addEventListener('mouseleave', hide);
+    row.addEventListener('focusin', function(){ show(row); });
+    row.addEventListener('focusout', hide);
+  });
+})();
+</script>
+</body>
+</html>
